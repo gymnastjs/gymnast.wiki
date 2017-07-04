@@ -8,7 +8,7 @@ New tests are added automatically. When adding a new [story](https://storybook.j
 
 To update tests, delete the baseline image of the test you want to update and push your deletion. CI will add a commit with the updated image.
 
-Baseline images are stored at [`/test/screenshot/images/baseline`](https://github.com/obartra/reflex/tree/master/test/screenshot/images/baseline)
+Baseline images are co located next to stories with the extension `.spec.png`
 
 ## Running tests locally
 
