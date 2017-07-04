@@ -9,7 +9,7 @@ If your needs differ you are encouraged to define your own wrappers or [submit a
 
 - [Offset](https://github.com/obartra/reflex/blob/master/src/derived/offset.js): [wiki](https://github.com/obartra/reflex/wiki/Offset)
 - [Root](https://github.com/obartra/reflex/blob/master/src/derived/root.js): [wiki](https://github.com/obartra/reflex/wiki/Root)
-- [Col](https://github.com/obartra/reflex/blob/master/src/derived/col.js)
+- [Col](https://github.com/obartra/reflex/blob/master/src/derived/col.js): [wiki](https://github.com/obartra/reflex/wiki/Col)
 
 
 ## Layout
