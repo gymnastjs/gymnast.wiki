@@ -1,16 +1,16 @@
-# Usage Guide
+### Usage Guide
 
-## Core Components
+Core Components
 - [Layout](https://github.com/obartra/reflex/wiki/Layout)
 - [Grid](https://github.com/obartra/reflex/wiki/Grid)
 
-## Derived Components
+Derived Components
 - [Col](https://github.com/obartra/reflex/wiki/Col)
 - [Offset](https://github.com/obartra/reflex/wiki/Offset)
 - [Root](https://github.com/obartra/reflex/wiki/Root)
 
-## API
+API
 - [Spacing](https://github.com/obartra/reflex/wiki/Spacing)
 
-# Development Guide
+### Development Guide
 - [Screenshots](https://github.com/obartra/reflex/wiki/Screenshots)
