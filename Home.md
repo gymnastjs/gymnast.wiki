@@ -13,6 +13,8 @@ If your needs differ you are encouraged to define your own wrappers or [submit a
 - [Root](https://github.com/obartra/reflex/blob/master/src/derived/root.js): [wiki](https://github.com/obartra/reflex/wiki/Root)
 - [Col](https://github.com/obartra/reflex/blob/master/src/derived/col.js): [wiki](https://github.com/obartra/reflex/wiki/Col)
 
+To simplify page creation you can use `devMode` which will set different background colors to view box positioning more clearly. You can find more information [here](https://github.com/obartra/reflex/wiki/Dev-Mode)
+
 ## Development Guide
 
 - [Screenshots](https://github.com/obartra/reflex/wiki/Screenshots)
