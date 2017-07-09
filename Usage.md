@@ -3,7 +3,7 @@ Reflex goal is to provide a complete layout solution. It has 2 main components:
 - [Layout](https://github.com/obartra/reflex/blob/master/src/layout.hoc.js): [wiki](https://github.com/obartra/reflex/wiki/Layout)
 - [Grid](https://github.com/obartra/reflex/blob/master/src/grid.hoc.js): [wiki](https://github.com/obartra/reflex/wiki/Grid)
 
-And several derived ones. Derived components are based on `<Grid />` and meant as convenience methods, by extending or setting defaults for `<Grid />`.
+And several derived ones. Derived components are based on `<Grid />` and meant as convenience methods. They extend or set different default values for `<Grid />`.
 
 If your needs differ you are encouraged to define your own wrappers or [submit a PR](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)! Provided derived components are available [here](https://github.com/obartra/reflex/tree/master/src/derived).
 
