@@ -1,4 +1,4 @@
-`<Layout />` Component allows positioning of full width sections of a page. Code is available [here](https://github.com/obartra/reflex/blob/master/src/layout.hoc.js).
+`<Layout />` Component allows positioning of full width sections of a page. Code is available [here](https://github.com/obartra/reflex/blob/master/src/layout.js).
 
 It defines the different vertical sections like header and footer sections. The different stories within the "Examples" section of the [storybook demo](https://obartra.github.io/reflex/?selectedKind=%20Examples) showcase its usage.
 
