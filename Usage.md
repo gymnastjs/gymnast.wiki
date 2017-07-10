@@ -1,3 +1,5 @@
+[Getting Started](https://github.com/obartra/reflex/wiki/Getting-Started)
+
 Reflex goal is to provide a complete layout solution. It has 2 main components:
 
 - [Layout](https://github.com/obartra/reflex/blob/master/src/layout.hoc.js): [wiki](https://github.com/obartra/reflex/wiki/Layout)
