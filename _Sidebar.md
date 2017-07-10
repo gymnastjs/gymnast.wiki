@@ -1,5 +1,7 @@
 ### [Usage Guide](https://github.com/obartra/reflex/wiki/Usage)
 
+[Getting Started](https://github.com/obartra/reflex/wiki/Getting-Started)
+
 Core Components
 - [Layout](https://github.com/obartra/reflex/wiki/Layout)
 - [Grid](https://github.com/obartra/reflex/wiki/Grid)
