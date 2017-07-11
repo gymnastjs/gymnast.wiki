@@ -2,9 +2,6 @@ This guide assumes some familiarity with [React](https://facebook.github.io/reac
 
 Reflex is composed of 2 main Components (Grid and Layout):
 
-- [Layout](https://github.com/obartra/reflex/wiki/Layout)
-- [Grid](https://github.com/obartra/reflex/wiki/Grid)
-
 ## Grid
 
 [Grid](https://github.com/obartra/reflex/wiki/Grid) is an infinitely nestable 12 column layout container.
