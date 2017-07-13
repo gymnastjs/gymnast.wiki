@@ -17,4 +17,24 @@ For instance:
 - `padding={[0, 0.5, 0, 0]}` adds `12px` of padding to the right of the element
 - `padding={[2, 0]}` adds `48px` of vertical padding but none horizontally
 
-A common value is `[0, 0.5, 1]` which is used for positioning elements within the grid
+A common value is `[0, 0.5, 1]` which is used for positioning elements within the grid which is what `<Col>` does. To see its usage check the [Autoflow](https://obartra.github.io/reflex/?selectedKind=%20Api&selectedStory=Autoflow) example
+
+## Implementation
+
+`padding` parameter sets the actual padding of the box as expected. Unfortunately, `margin` cannot set the actual margin without distorting the box size. In order for margin to align with the grid, we would need [box-sizing](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing) to be set to `margin-box` which does not exist in CSS.
+
+To work around that, margin is implemented as transparent border which are accounted for when setting `box-sizing: border-box`. It becomes clearer when looking at the box model:
+
+![boxmodel](https://user-images.githubusercontent.com/3877773/28169610-bedb39a8-6797-11e7-854e-48d746f32fad.png)
+
+## Limitations
+
+Because `box-sizing: border-box` is all we can use to ensure the expected width is respected, we have to use borders.
+
+This means that custom borders cannot be set on Grid elements but there are a couple workarounds:
+
+- [outline](https://developer.mozilla.org/en-US/docs/Web/CSS/outline) when you want a border on all corners
+- [box-shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow) without blur radius
+- Placing a full size div inside `<Grid />` with an actual border
+
+[CSS Tricks](https://css-tricks.com/snippets/css/multiple-borders/) has some more detailed tips on how to achieve that.
