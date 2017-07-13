@@ -16,4 +16,5 @@ API
 - [dev / devMode](https://github.com/obartra/reflex/wiki/Dev-Mode)
 
 ### [Development Guide](https://github.com/obartra/reflex/wiki/Development)
+- [Contributing](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)
 - [Screenshots](https://github.com/obartra/reflex/wiki/Screenshots)
