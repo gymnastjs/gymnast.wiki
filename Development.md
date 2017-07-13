@@ -1,3 +1,2 @@
-## Development Guide
-
+- [Contributing](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)
 - [Screenshots](https://github.com/obartra/reflex/wiki/Screenshots)
