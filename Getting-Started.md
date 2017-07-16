@@ -15,7 +15,7 @@ Reflex is composed of 2 main Components (Grid and Layout):
 </Grid>
 ```
 
-This will render a `<Grid>` that itself contains 2 Grids, a size `4` and a size `8` one. Since `4 + 8 = 12`, this takes the full width of the parent one. We can add more `<Grid>` elements and they'll just overflow to the next row as seen [here](https://obartra.github.io/reflex/?selectedKind=%20Api&selectedStory=Autoflow).
+This will render a `<Grid>` that itself contains 2 Grids, a size `4` and a size `8` one. Since `4 + 8 = 12`, this takes the full width of the parent one. We can add more `<Grid>` elements and they'll just overflow to the next row as seen [here](https://obartra.github.io/reflex/?selectedKind=%20Grid&selectedStory=Autoflow).
 
 Also note that inside the Grid of size `8` we have another Grid of size `12`. These `12` columns are relative to the size of `<Grid size={8} />`. That's the nestable part. Every time you create a new `<Grid />` it defines 12 new columns within itself.
 
