@@ -43,3 +43,22 @@ Also note that inside the Grid of size `8` we have another Grid of size `12`. Th
 ```
 
 This example creates a group of `<Layout/>` components to define a header and body sections. Header will be fixed to the top and body will stretch to fit the parent.
+
+## Other Components
+
+Reflex includes several Components derived from Grid. They are meant as convenience methods and extend or set different default values for `<Grid />`.
+
+If your needs differ you are encouraged to define your own wrappers or [submit a PR](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)! Provided derived components are available [here](https://github.com/obartra/reflex/tree/master/src/derived).
+
+- [Offset](https://github.com/obartra/reflex/blob/master/src/derived/offset.js): [wiki](https://github.com/obartra/reflex/wiki/Offset)
+- [Root](https://github.com/obartra/reflex/blob/master/src/derived/root.js): [wiki](https://github.com/obartra/reflex/wiki/Root)
+- [Col](https://github.com/obartra/reflex/blob/master/src/derived/col.js): [wiki](https://github.com/obartra/reflex/wiki/Col)
+
+## Responsive Layouts
+
+Reflex does not support responsive layouts out of the box but it can easily be combined with other packages to achieve the same results. If you want to adapt your layout to multiple resolutions, check [Responsive Grids](https://github.com/obartra/reflex/wiki/Responsive-Grids) for more info.
+
+## Dev Mode
+
+To simplify page creation you can use `devMode` which will set different background colors to view box positioning more clearly. You can find more information [here](https://github.com/obartra/reflex/wiki/Dev-Mode)
+
