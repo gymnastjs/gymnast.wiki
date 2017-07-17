@@ -4,7 +4,7 @@ The goal of this article is to get a general sense of how most grid systems work
 
 > A structure comprising a series of horizontal and vertical lines, used to arrange content.
 
-It is a way to lay out elements in a page, both vertically and horizontally. 
+In web development, it is a way to lay out elements in a page, both vertically and horizontally. 
 
 It provides structure, both ensuring consistency between pages and making it easier to align different sections within a page.
 
