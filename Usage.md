@@ -1,16 +1,7 @@
-[Getting Started](https://github.com/obartra/reflex/wiki/Getting-Started)
+Reflex goal is to provide a complete layout solution combining both a Grid system and a Layout system.
 
-Reflex goal is to provide a complete layout solution. It has 2 main components:
+If you are not familiar with how grids work, check [Intro to Grids](https://github.com/obartra/reflex/wiki/Intro-to-Grids) for a general introduction, not specific to Reflex.
 
-- [Layout](https://github.com/obartra/reflex/blob/master/src/layout.js): [wiki](https://github.com/obartra/reflex/wiki/Layout)
-- [Grid](https://github.com/obartra/reflex/blob/master/src/grid.js): [wiki](https://github.com/obartra/reflex/wiki/Grid)
+To get started with Reflex, check the [Getting Started](https://github.com/obartra/reflex/wiki/Getting-Started) guide.
 
-And several derived ones. Derived components are based on `<Grid />` and meant as convenience methods. They extend or set different default values for `<Grid />`.
 
-If your needs differ you are encouraged to define your own wrappers or [submit a PR](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)! Provided derived components are available [here](https://github.com/obartra/reflex/tree/master/src/derived).
-
-- [Offset](https://github.com/obartra/reflex/blob/master/src/derived/offset.js): [wiki](https://github.com/obartra/reflex/wiki/Offset)
-- [Root](https://github.com/obartra/reflex/blob/master/src/derived/root.js): [wiki](https://github.com/obartra/reflex/wiki/Root)
-- [Col](https://github.com/obartra/reflex/blob/master/src/derived/col.js): [wiki](https://github.com/obartra/reflex/wiki/Col)
-
-To simplify page creation you can use `devMode` which will set different background colors to view box positioning more clearly. You can find more information [here](https://github.com/obartra/reflex/wiki/Dev-Mode)
