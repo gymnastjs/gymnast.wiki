@@ -1,4 +1,4 @@
-### [Usage Guide](https://github.com/obartra/reflex/wiki/Usage)
+### Usage Guide
 
 - [Intro to Grids](https://github.com/obartra/reflex/wiki/Intro-to-Grids)
 - [Getting Started](https://github.com/obartra/reflex/wiki/Getting-Started)
@@ -19,6 +19,6 @@ API
 Other
 - [Responsive Grids](https://github.com/obartra/reflex/wiki/Responsive-Grids)
 
-### [Development Guide](https://github.com/obartra/reflex/wiki/Development)
+### Development Guide
 - [Contributing](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)
 - [Screenshots](https://github.com/obartra/reflex/wiki/Screenshots)
