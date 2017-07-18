@@ -18,6 +18,7 @@ API
 
 Other
 - [Responsive Grids](https://github.com/obartra/reflex/wiki/Responsive-Grids)
+- [Yet Another Grid System](https://github.com/obartra/reflex/wiki/Yet-Another-Grid-System)
 
 ### Development Guide
 - [Contributing](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)
