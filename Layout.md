@@ -2,7 +2,7 @@
 
 It divides the page in sections like header, body and footer sections. The different stories within the "Layout" section of the [storybook demo](https://obartra.github.io/reflex/?selectedKind=%20Layout) showcase its usage.
 
-### API
+## API
 
 All parameters are optional
 
@@ -13,7 +13,7 @@ All parameters are optional
 | overflow  | String | scrollbars / visible (default) |
 | height    | String | parent / auto / fit (default)  |
 
-#### Height
+### Height
 
 Height determines how a `<Layout/>` element grows vertically. There are 3 valid values:
 
@@ -31,17 +31,17 @@ Height determines how a `<Layout/>` element grows vertically. There are 3 valid 
   - Behaves like `size="auto"` on `<Grid>` but for vertical spacing.
   - [Example](https://obartra.github.io/reflex/?selectedKind=%20Layout&selectedStory=Auto)
 
-#### Margin
+### Margin
 
 Following [spacing](https://github.com/obartra/reflex/wiki/Spacing), you define an array of max length 3 where the items determine if half, full, double or no margin should be applied.
 
-#### Overflow
+### Overflow
 
 Layout Elements overflow by default. You can set `overflow="scrollbars"` to sets vertical scrollbars when needed instead.
 
 Note that this behavior is only needed if the `<Layout/>` element has a limited height (`auto` and `parent`).
 
-#### Fixed
+### Fixed
 
 `fixed` parameter can be set to either `"top"` or `"bottom"`. It forces the `<Layout>` Component to break out of the normal flow of the page and positions it either to the top or bottom of the page.
 
