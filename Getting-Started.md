@@ -28,13 +28,13 @@ Also note that inside the Grid of size `8` we have another Grid of size `12`. Th
 `<Layout>` can only contain `<Layout>` or `<Grid>` components as children. It is used to define different sections of the page.
 
 ```jsx
-<Layout type="parent">
+<Layout height="parent">
   <Layout fixed="top">
     <Grid margin={[0, 1]} padding={[0, 1]}>
       <h1>Header</h1>
     </Grid>
   </Layout>
-  <Layout type="stretch">
+  <Layout height="auto">
     <Grid margin={[0, 1]} padding={[0, 1]}>
       <h1>Body</h1>
     </Grid>
