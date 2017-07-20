@@ -6,13 +6,30 @@ It divides the page in sections like header, body and footer sections. The diffe
 
 All parameters are optional
 
+| Parameter | Type   | Valid Values                   |
+|-----------|--------|--------------------------------|
+| fixed     | String | top / bottom                   |
+| margin    | Array  | 0 / 0.5 / 1 / 2                |
+| overflow  | String | scrollbars / visible (default) |
+| height    | String | parent / auto / fit (default)  |
+
 #### Height
 
 Height determines how a `<Layout/>` element grows vertically. There are 3 valid values:
 
-- `'parent'`: sets minimum height to 100% but will exceed it if content exceeds it. ([Demo](https://obartra.github.io/reflex/?selectedKind=%20Layout&selectedStory=Parent))
-- `'fit'` (default): sizes content to fit, like `size="fit"` on `<Grid/>` but for vertical spacing. ([Demo](https://obartra.github.io/reflex/?selectedKind=%20Layout&selectedStory=Default))
-- `'auto'`: sets size to fill the available space, and divides it evenly with other siblings sized `'auto'`. It behaves like `size="auto"` on `<Grid>` but for vertical spacing. ([Demo](https://obartra.github.io/reflex/?selectedKind=%20Layout&selectedStory=Auto))
+- `parent`
+  - Sets minimum height to 100%
+  - It can exceed 100% if content exceeds it.
+  - [Example](https://obartra.github.io/reflex/?selectedKind=%20Layout&selectedStory=Parent)
+- `fit` (default)
+  - Sizes `<Layout>` to fit its content
+  - Behaves like `size="fit"` on `<Grid/>` but for vertical spacing.
+  - [Example](https://obartra.github.io/reflex/?selectedKind=%20Layout&selectedStory=Default)
+- `auto`
+  - Sizes to fill the available space
+  - If there are multiple siblings with `height="auto"`, divides vertical space evenly among them.
+  - Behaves like `size="auto"` on `<Grid>` but for vertical spacing.
+  - [Example](https://obartra.github.io/reflex/?selectedKind=%20Layout&selectedStory=Auto)
 
 #### Margin
 
@@ -29,12 +46,3 @@ Note that this behavior is only needed if the `<Layout/>` element has a limited 
 `fixed` parameter can be set to either `"top"` or `"bottom"`. It forces the `<Layout>` Component to break out of the normal flow of the page and positions it either to the top or bottom of the page.
 
 Note that, because of that, any element behind it may need additional padding to ensure it doesn't get placed behind it. To see an example of this and how to work around it, check the implementation of the body in the [Cards Example](https://obartra.github.io/reflex/?selectedKind=%20Examples&selectedStory=Cards)
-
-#### Summary
-
-| Parameter | Type   | Valid Values                   |
-|-----------|--------|--------------------------------|
-| fixed     | String | top / bottom                   |
-| margin    | Array  | 0 / 0.5 / 1 / 2                |
-| overflow  | String | scrollbars / visible (default) |
-| height    | String | parent / auto / fit (default)  |
