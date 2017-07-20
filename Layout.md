@@ -6,12 +6,12 @@ It divides the page in sections like header, body and footer sections. The diffe
 
 All parameters are optional
 
-| Parameter | Type   | Valid Values                   |
-|-----------|--------|--------------------------------|
-| fixed     | String | top / bottom                   |
-| margin    | Array  | 0 / 0.5 / 1 / 2                |
-| overflow  | String | scrollbars / visible (default) |
-| height    | String | parent / auto / fit (default)  |
+| Parameter | Type   | Valid Values                   | Default   |
+|-----------|--------|--------------------------------|-----------|
+| fixed     | String | top / bottom / undefined       | undefined |
+| margin    | Array  | 0 / 0.5 / 1 / 2                | [0]       |
+| overflow  | String | scrollbars / undefined         | undefined |
+| height    | String | parent / auto / fit            | fit       |
 
 ### Height
 
