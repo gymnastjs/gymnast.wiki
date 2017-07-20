@@ -1,19 +1,55 @@
 Grid is an infinitely nestable 12 column layout container. By default it has no margins or paddings but they can be added as needed using the `margin` or `padding` parameters. The columns defined are always relative to the container, not the parent element.
 
-## Sizing
+## API
 
-The `size` parameter can take values from `1` through `12` (inclusive) and their use should be preferred over `'auto'` or `'fit'`.
+All parameters are optional
 
-`'fit'`: The Grid will be sized to fit its content
-`'auto'`: The Grid will be size to fill the remaining space
+| Parameter | Type            | Valid Values             | Default |
+|-----------|-----------------|--------------------------|---------|
+| align     | String          | top / center / bottom    | top     |
+| justify   | String          | left / center / right    | left    |
+| margin    | Array           | 0 / 0.5 / 1 / 2          | [0]     |
+| padding   | Array           | 0 / 0.5 / 1 / 2          | [0]     |
+| size      | Number / String | [1, 12] / fit / auto     | 12      |
 
-Note that when you are using `'fit'` or `'auto'` elements will no longer overflow as expected because they won't be tied to the Grid anymore.
+### Align
 
-You can see usage examples of `'fit'` on the tab navigation on the [report page](https://obartra.github.io/reflex/?selectedKind=%20Examples&selectedStory=Report) example.
+[Example](https://obartra.github.io/reflex/?selectedKind=%20Grid&selectedStory=Align)
 
-## Spacing
+Vertically aligns the contents of the `Grid`:
+
+<img src="https://github.com/obartra/reflex/blob/master/storybook/stories/grid/align.spec.png" height="200" />
+
+### Justify
+
+[Example](https://obartra.github.io/reflex/?selectedKind=%20Grid&selectedStory=Justify)
+
+Horizontally aligns the contents of the `Grid`
+
+<img src="https://github.com/obartra/reflex/blob/master/storybook/stories/grid/justify.spec.png" height="200" />
+
+### Spacing
 
 There are 2 ways to define separation between Grids, `padding` and `margin`. They are both defined following css syntax as explained [here](https://github.com/obartra/reflex/wiki/Spacing).
+
+#### Margin
+
+You can define an array of max length 3 where the items determine if half, full, double or no margin should be applied.
+
+#### Padding
+
+You can define an array of max length 3 where the items determine if half, full, double or no padding should be applied.
+
+### Size
+
+This parameter indicates the number of columns to size this component. The value can range from `1` through `12` (inclusive).
+
+There are 2 additional sizing options that cause an element to break its normal flow within the grid:
+
+- `fit`: To size to fit the content (regardless of columns)
+- `auto`: To evenly divide the remaining space with other elements.
+
+You can see usage examples of `'fit'` on the tab navigation on the [report page](https://obartra.github.io/reflex/?selectedKind=%20Examples&selectedStory=Report) example.
 
 ## Page Margins
 
@@ -36,31 +72,3 @@ import { Root, Grid } from 'xn-reflex'
   {/* ... */}
 </Grid>
 ```
-
-## Offset
-
-Some 12 column grid layouts offer an offset parameter, to skip certain columns. We have intentionally removed this feature since we believe most layouts can be achieved without it. For any edge cases where that's not the case, we also provide an additional component named [Offset](https://github.com/obartra/reflex/wiki/Offset).
-
-To use Offset you simply add it before the column:
-
-```jsx
-import { Grid, Offset } from 'xn-reflex'
-
-<Grid>
-  <Offset size={5} />
-  <Grid size={5}>from columns 6 to 10</Grid>
-</Grid>
-```
-
-## API
-
-All parameters are optional
-
-| Parameter | Type   | Valid Values             | Description                                                            |
-|-----------|--------|--------------------------|------------------------------------------------------------------------|
-| align     | String | top / center / bottom    | vertically aligns the contents of the `Grid`                           |
-| justify   | String | left / center / right    | horizontally aligns the contents of the `Grid`                         |
-| margin    | Array  | 0 / 0.5 / 1 / 2          | Following [spacing](https://github.com/obartra/reflex/wiki/Spacing), you define an array of max length 3 where the items determine if half, full, double or no margin should be applied           |
-| offset    | Number | [1, 11]                  | The number of columns to skip when placing this Grid                   |
-| padding   | Array  | 0 / 0.5 / 1 / 2          | Following [spacing](https://github.com/obartra/reflex/wiki/Spacing), you define an array of max length 3 where the items determine if half, full, double or no padding should be applied          |
-| size     | Number / String | [1, 12] / fit / auto | The number of columns to size this component, 'fit'                to size to fit the content (regardless of columns) or 'auto' to evenly divide the remaining space with other elements. If omitted it defaults to 12                                                                                                |
