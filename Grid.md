@@ -18,7 +18,7 @@ All parameters are optional
 
 Vertically aligns the contents of the `Grid`:
 
-<img src="https://github.com/obartra/reflex/blob/master/storybook/stories/grid/align.spec.png" height="200" />
+<img src="https://github.com/obartra/reflex/blob/master/img/align.png" width="300" />
 
 ### Justify
 
@@ -26,7 +26,7 @@ Vertically aligns the contents of the `Grid`:
 
 Horizontally aligns the contents of the `Grid`
 
-<img src="https://github.com/obartra/reflex/blob/master/storybook/stories/grid/justify.spec.png" height="200" />
+<img src="https://github.com/obartra/reflex/blob/master/img/justify.png" width="300" />
 
 ### Spacing
 
