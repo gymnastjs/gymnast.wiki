@@ -4,7 +4,7 @@ This is a fair question, with so many different grid systems out there, why anot
 
 So, why do we need another one?
 
-![](https://imgs.xkcd.com/comics/standards.png)
+[![](https://github.com/obartra/reflex/blob/master/img/standards.png)](https://xkcd.com/927/)
 
 These grid systems provide the basic page structure, the same way that a styleguide provides you with the different components to use, but we still need to write the code that glues them together. Some containers may need additional padding, some won't, maybe we want a card that has a full bleed on only one side.
 
