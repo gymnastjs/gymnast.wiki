@@ -4,7 +4,7 @@ Some Grid systems allow setting classes that will switch columns from stacked to
 
 | Small Screen | Large Screen |
 |--------------|--------------|
-| <img src="https://user-images.githubusercontent.com/3877773/28272119-614c38c0-6abf-11e7-8e97-8eaaa9cef498.png" width="150" /> | <img src="https://user-images.githubusercontent.com/3877773/28272125-649a2348-6abf-11e7-9983-1b63581f4038.png" width="600" /> |
+| <img src="https://github.com/obartra/reflex/blob/master/img/responsiveVertical.png" width="150" /> | <img src="https://github.com/obartra/reflex/blob/master/img/responsiveHorizontal.png" width="600" /> |
 
 This is really convenient for static sites but less so for single page apps where the layout can change significantly between sizes and elements be placed in disjoint locations.
 
