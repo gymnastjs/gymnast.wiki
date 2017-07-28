@@ -18,4 +18,4 @@ How to toggle `devMode` on / off is up to you. For instance, you could toggle it
 
 Will be renderered as:
 
-![image](https://user-images.githubusercontent.com/3877773/28245495-1b79ca4a-69bd-11e7-9dcc-526d62965238.png)
+![base colors](https://github.com/obartra/reflex/blob/master/img/colors.png)
