@@ -2,7 +2,7 @@ A child `<Grid/>`, meant to be be placed next to other `<Grid />`s and autoflow.
 
 It is defined [here](https://github.com/obartra/reflex/blob/master/src/derived/col.js) and you can see the usage on the [autoflow example](https://obartra.github.io/reflex/?selectedKind=%20Api&selectedStory=Autoflow):
 
-![Autoflow Example](https://github.com/obartra/reflex/blob/master/storybook/stories/api/autoflow.spec.png)
+![Autoflow Example](https://github.com/obartra/reflex/blob/master/img/autoflow.png)
 
 ## Usage
 
