@@ -13,7 +13,7 @@ It is meant as a more semantic alternative to adding an empty sized Grid to achi
 To add a column after a certain element or from the start of a row, you can use `<Offset size={size}/>` where the size parameter is a number from 1 to 11.
 
 The offset example showcases its usage. The demo is available [here](https://obartra.github.io/reflex/?selectedKind=%20Api&selectedStory=Offset) and the code [here](https://github.com/obartra/reflex/blob/master/src/derived/offset.js)
-![Offset Usage](https://github.com/obartra/reflex/blob/master/storybook/stories/api/offset.spec.png).
+![Offset Usage](https://github.com/obartra/reflex/blob/master/img/offset.png).
 
 ## Alternatives
 
