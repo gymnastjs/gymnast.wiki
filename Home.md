@@ -1,4 +1,4 @@
-Reflex goal is to provide a complete layout solution combining both a Grid system and a Layout system.
+Reflex's goal is to provide a complete layout solution combining both a Grid system and a Layout system.
 
 ## Usage
 
