@@ -25,7 +25,7 @@ A common value is `[0, 0.5, 1]` which is used for positioning elements within th
 
 To work around that, margin is implemented as transparent border which are accounted for when setting `box-sizing: border-box`. It becomes clearer when looking at the box model:
 
-![boxmodel](https://user-images.githubusercontent.com/3877773/28169610-bedb39a8-6797-11e7-854e-48d746f32fad.png)
+![Box Model](https://github.com/obartra/reflex/blob/master/img/boxModel.png)
 
 ## Limitations
 
