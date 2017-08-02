@@ -1,4 +1,4 @@
-Screenshot tests run on CI using [Chrome WebDriver](https://sites.google.com/a/chromium.org/chromedriver/downloads). Each branch's stories are compared against their baseline to detect any regressions.
+Screenshot tests run on CI using [Saucelabs](https://saucelabs.com/). Each branch's stories are compared against their baseline to detect any regressions.
 
 ## Adding new tests
 
@@ -12,46 +12,19 @@ Baseline images are co located next to stories with the extension `.spec.png`
 
 ## Running tests locally
 
-Generated screenshots vary depending on which machine they run on. That's why it's important for CI to generate them. That way we can ensure any differences are related to changes on the content itself rather than cross platform issues.
+Generated screenshots are tedious to generate locally so avoid it if you can and rely on CI to generate images for you.
 
-If you choose to run your tests locally, do not commit them since they will cause CI to fail. You are encouraged to follow the instructions to Add or Update tests instead.
+Because we don't have a SauceLabs tunnel set up, if you want to run these commands locally, you will need to make an endpoint publicly available. Thankfully [ngrok](https://ngrok.com/) makes it easy.
 
-To run the tests locally you will need selenium server and chrome webdriver.
+1. Install ngrok (`yarn global add ngrok`)
+1. On a separate process, run `yarn start` to start the local server
+1. Run `ngrok http 9001` to get a publicly available URL
+1. Visit that URL to confirm it's working (it should look like: `https://f81c31a2.ngrok.io`)
 
-### Installing dependencies
+To access SauceLabs, we'll need an account there, you can create one [for free](https://saucelabs.com/signup/trial). Once created, add the username as an environment variable at `SAUCE_USERNAME` and the access key from [User Settings](https://saucelabs.com/beta/user-settings) at `SAUCE_ACCESS_KEY`.
 
-#### On OSX
-
-```bash
-brew install selenium-server-standalone
-brew install chromedriver
-```
-
-Make sure `selenium-server` is running before running the image comparison
-
-#### On Ubuntu
-
-You can follow [these instructions](https://gist.github.com/ziadoz/3e8ab7e944d02fe872c3454d17af31a5) to install Selenium and Chrome WebDriver.
-
-They are more or less equivalent to:
+Now we should be able to run image tests locally (but on SauceLabs) with:
 
 ```bash
-sudo apt-get update
-sudo apt-get install -y openjdk-8-jre-headless libxi6 libgconf-2-4
-wget -N http://chromedriver.storage.googleapis.com/2.27/chromedriver_linux64.zip -P ~/
-unzip ~/chromedriver_linux64.zip -d ~/
-rm ~/chromedriver_linux64.zip
-sudo mv -f ~/chromedriver .
-sudo chmod +x ./chromedriver
-wget https://selenium-release.storage.googleapis.com/2.44/selenium-server-standalone-2.44.0.jar
-java -jar selenium-server-standalone-2.44.0.jar
-```
-This will add `chromedriver` to your current folder and download and start selenium server. 
-
-### Usage
-
-On a new process, you can now invoke:
-
-```bash
-yarn test:image -- --url http://localhost:9001/iframe.html
+yarn test:image -- --url ${ngrokUrl}/iframe.html
 ```
