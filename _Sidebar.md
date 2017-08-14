@@ -6,6 +6,7 @@
 Core Components
 - [Layout](https://github.com/obartra/reflex/wiki/Layout)
 - [Grid](https://github.com/obartra/reflex/wiki/Grid)
+- [Base](https://github.com/obartra/reflex/wiki/Base)
 
 Derived Components
 - [Col](https://github.com/obartra/reflex/wiki/Col)
