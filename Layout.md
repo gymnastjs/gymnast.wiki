@@ -6,12 +6,16 @@ It divides the page in sections like header, body and footer sections. The diffe
 
 All parameters are optional
 
-| Parameter | Type   | Valid Values                   | Default   |
-|-----------|--------|--------------------------------|-----------|
-| fixed     | String | top / bottom / undefined       | undefined |
-| margin    | Array  | 0 / 0.5 / 1 / 2                | [0]       |
-| overflow  | String | scrollbars / undefined         | undefined |
-| height    | String | parent / auto / fit            | fit       |
+| Parameter     | Type   | Valid Values                   | Default   |
+|---------------|--------|--------------------------------|-----------|
+| fixed         | String | top / bottom / undefined       | undefined |
+| margin        | Array  | 0 / 0.5 / 1 / 2                | [0]       |
+| overflow      | String | scrollbars / undefined         | undefined |
+| height        | String | parent / auto / fit            | fit       |
+| marginTop     | Number | 0 / 0.5 / 1 / 2                | undefined |
+| marginRight   | Number | 0 / 0.5 / 1 / 2                | undefined |
+| marginBottom  | Number | 0 / 0.5 / 1 / 2                | undefined |
+| marginLeft    | Number | 0 / 0.5 / 1 / 2                | undefined |
 
 ### Height
 
@@ -34,6 +38,10 @@ Height determines how a `<Layout/>` element grows vertically. There are 3 valid 
 ### Margin
 
 Following [spacing](https://github.com/obartra/reflex/wiki/Spacing), you define an array of max length 3 where the items determine if half, full, double or no margin should be applied.
+
+### margin[Direction]
+
+A number indicating if half, full, double or no margin should be applied on that direction.
 
 ### Overflow
 
