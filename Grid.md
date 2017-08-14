@@ -24,19 +24,15 @@ All parameters are optional
 
 ### Align
 
-[Example](https://obartra.github.io/reflex/?selectedKind=%20Grid&selectedStory=Align)
-
 Vertically aligns the contents of the `Grid`:
 
-<img src="https://github.com/obartra/reflex/blob/master/img/align.png" width="300" />
+[<img src="https://github.com/obartra/reflex/blob/master/img/align.png" width="300" />](https://obartra.github.io/reflex/?selectedKind=%20Grid&selectedStory=Align)
 
 ### Justify
 
-[Example](https://obartra.github.io/reflex/?selectedKind=%20Grid&selectedStory=Justify)
-
 Horizontally aligns the contents of the `Grid`
 
-<img src="https://github.com/obartra/reflex/blob/master/img/justify.png" width="300" />
+[<img src="https://github.com/obartra/reflex/blob/master/img/justify.png" width="300" />](https://obartra.github.io/reflex/?selectedKind=%20Grid&selectedStory=Justify)
 
 ### Spacing
 
