@@ -9,7 +9,7 @@ They follow [css positioning syntax](https://developer.mozilla.org/en-US/docs/We
 
 valid values are limited to `0`, `0.5`, `1` and `2` and passed as an array. `0` means no margin, `0.5` means half of the gutter, `1` is the gutter size and `2` is twice that value.
 
-This value is not configurable at the moment and set to `24px`.
+This value is not configurable for Grids and set to `24px`. If you want to set different a different base, you can do so with the [`<Base/>` Component](https://github.com/obartra/reflex/wiki/Base).
 
 For instance:
 
@@ -19,11 +19,25 @@ For instance:
 
 A common value is `[0, 0.5, 1]` which is used for positioning elements within the grid which is what `<Col>` does. To see its usage check the [Autoflow](https://obartra.github.io/reflex/?selectedKind=%20Api&selectedStory=Autoflow) example
 
+## Direction syntax
+
+When you only want to modify one or two margins, the `margin` syntax can be cumbersome. Instead, you can also specify these values directly by setting `marginTop`, `marginRight`, `marginBottom` and / or `marginLeft`. 
+
+This also applies to `padding` (with the equivalent `paddingTop`, `paddingRight`, `paddingBottom` and `paddingLeft` parameters).
+
+Note that `padding` and `paddingDirection` and `margin` and `marginDirection` cannot be used simultaneously.
+
+The syntax would then look like:
+
+```jsx
+<Grid paddingTop={1} paddingLeft={0.5} />
+```
+
 ## Implementation
 
 `padding` parameter sets the actual padding of the box as expected. Unfortunately, `margin` cannot set the actual margin without distorting the box size. In order for margin to align with the grid, we would need [box-sizing](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing) to be set to `margin-box` which does not exist in CSS.
 
-To work around that, margin is implemented as transparent border which are accounted for when setting `box-sizing: border-box`. It becomes clearer when looking at the box model:
+To work around that, margin is implemented as a transparent border. Transparent borders are accounted for when setting `box-sizing: border-box`. It becomes clearer when looking at the box model:
 
 ![Box Model](https://github.com/obartra/reflex/blob/master/img/boxModel.png)
 
