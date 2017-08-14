@@ -1,16 +1,26 @@
 Grid is an infinitely nestable 12 column layout container. By default it has no margins or paddings but they can be added as needed using the `margin` or `padding` parameters. The columns defined are always relative to the container, not the parent element.
 
+Note that while `<Grid/>` is a considered a core component, it's actually derived from [`<Base />`](https://github.com/obartra/reflex/wiki/Base)
+
 ## API
 
 All parameters are optional
 
-| Parameter | Type            | Valid Values             | Default |
-|-----------|-----------------|--------------------------|---------|
-| align     | String          | top / center / bottom    | top     |
-| justify   | String          | left / center / right    | left    |
-| margin    | Array           | 0 / 0.5 / 1 / 2          | [0]     |
-| padding   | Array           | 0 / 0.5 / 1 / 2          | [0]     |
-| size      | Number / String | [1, 12] / fit / auto     | 12      |
+| Parameter     | Type            | Valid Values             | Default   |
+|---------------|-----------------|--------------------------|-----------|
+| align         | String          | top / center / bottom    | top       |
+| justify       | String          | left / center / right    | left      |
+| margin        | Array           | 0 / 0.5 / 1 / 2          | [0]       |
+| padding       | Array           | 0 / 0.5 / 1 / 2          | [0]       |
+| size          | Number / String | [1, 12] / fit / auto     | 12        |
+| paddingTop    | Number          | 0 / 0.5 / 1 / 2          | undefined |
+| paddingRight  | Number          | 0 / 0.5 / 1 / 2          | undefined |
+| paddingBottom | Number          | 0 / 0.5 / 1 / 2          | undefined |
+| paddingLeft   | Number          | 0 / 0.5 / 1 / 2          | undefined |
+| marginTop     | Number          | 0 / 0.5 / 1 / 2          | undefined |
+| marginRight   | Number          | 0 / 0.5 / 1 / 2          | undefined |
+| marginBottom  | Number          | 0 / 0.5 / 1 / 2          | undefined |
+| marginLeft    | Number          | 0 / 0.5 / 1 / 2          | undefined |
 
 ### Align
 
@@ -39,6 +49,10 @@ You can define an array of max length 3 where the items determine if half, full,
 #### Padding
 
 You can define an array of max length 3 where the items determine if half, full, double or no padding should be applied.
+
+#### margin[Direction] / padding[Direction]
+
+A number indicating if half, full, double or no margin / padding should be applied on that direction.
 
 ### Size
 
