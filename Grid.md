@@ -8,7 +8,7 @@ All parameters are optional
 
 | Parameter     | Type            | Valid Values             | Default   |
 |---------------|-----------------|--------------------------|-----------|
-| align         | String          | top / center / bottom    | top       |
+| align         | String          | top / center / bottom    | stretch   |
 | justify       | String          | left / center / right    | left      |
 | margin        | Array           | 0 / 0.5 / 1 / 2          | [0]       |
 | padding       | Array           | 0 / 0.5 / 1 / 2          | [0]       |
