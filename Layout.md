@@ -22,8 +22,8 @@ All parameters are optional
 Height determines how a `<Layout/>` element grows vertically. There are 3 valid values:
 
 - `parent`
-  - Sets minimum height to 100%
-  - It can exceed 100% if content exceeds it.
+  - Sets height to 100% to work around IE `min-height` issues.
+  - Its content can exceed 100%.
   - [Example](https://obartra.github.io/reflex/?selectedKind=%20Layout&selectedStory=Parent)
 - `fit` (default)
   - Sizes `<Layout>` to fit its content
