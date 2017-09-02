@@ -7,7 +7,7 @@ They follow [css positioning syntax](https://developer.mozilla.org/en-US/docs/We
 > - Three values apply first to top, second to left and right and third to bottom.
 > - Four values apply to top, right, bottom and left in that order (clockwise).
 
-valid values are limited to `0`, `0.5`, `1` and `2` and passed as an array. `0` means no margin, `0.5` means half of the gutter, `1` is the gutter size and `2` is twice that value.
+valid values are limited to `0`, `0.5`, `1` and `2`. `0` means no margin, `0.5` means half of the gutter, `1` is the gutter size and `2` is twice that value.
 
 This value is not configurable for Grids and set to `24px`. If you want to set different a different base, you can do so with the [`<Base/>` Component](https://github.com/obartra/reflex/wiki/Base).
 
@@ -18,6 +18,15 @@ For instance:
 - `padding={[2, 0]}` adds `48px` of vertical padding but none horizontally
 
 A common value is `[0, 0.5, 1]` which is used for positioning elements within the grid which is what `<Col>` does. To see its usage check the [Autoflow](https://obartra.github.io/reflex/?selectedKind=%20Api&selectedStory=Autoflow) example
+
+## Formats
+
+You can input these values in any of the following formats:
+
+- An array, e.g.: `margin={[1, 0]}`
+- A comma-separated string, e.g. `margin="1,0"` or `margin="1, 0"`
+- A space-separated string, e.g. `margin="1 0"` or `margin="1"`
+- A single number, e.g. `margin={1}`
 
 ## Direction syntax
 
