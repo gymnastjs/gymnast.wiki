@@ -6,16 +6,16 @@ It divides the page in sections like header, body and footer sections. The diffe
 
 All parameters are optional
 
-| Parameter     | Type   | Valid Values                   | Default   |
-|---------------|--------|--------------------------------|-----------|
-| fixed         | String | top / bottom / undefined       | undefined |
-| margin        | Array  | 0 / 0.5 / 1 / 2                | [0]       |
-| overflow      | String | scrollbars / undefined         | undefined |
-| height        | String | parent / auto / fit            | fit       |
-| marginTop     | Number | 0 / 0.5 / 1 / 2                | undefined |
-| marginRight   | Number | 0 / 0.5 / 1 / 2                | undefined |
-| marginBottom  | Number | 0 / 0.5 / 1 / 2                | undefined |
-| marginLeft    | Number | 0 / 0.5 / 1 / 2                | undefined |
+| Parameter     | Type                    | Valid Values                   | Default   |
+|---------------|-------------------------|--------------------------------|-----------|
+| fixed         | String                  | top / bottom / undefined       | undefined |
+| margin        | Array / String / Number | 0 / 0.5 / 1 / 2                | [0]       |
+| overflow      | String                  | scrollbars / undefined         | undefined |
+| height        | String                  | parent / auto / fit            | fit       |
+| marginTop     | Number                  | 0 / 0.5 / 1 / 2                | undefined |
+| marginRight   | Number                  | 0 / 0.5 / 1 / 2                | undefined |
+| marginBottom  | Number                  | 0 / 0.5 / 1 / 2                | undefined |
+| marginLeft    | Number                  | 0 / 0.5 / 1 / 2                | undefined |
 
 ### Height
 
@@ -37,7 +37,9 @@ Height determines how a `<Layout/>` element grows vertically. There are 3 valid 
 
 ### Margin
 
-Following [spacing](https://github.com/obartra/reflex/wiki/Spacing), you define an array of max length 3 where the items determine if half, full, double or no margin should be applied.
+Margin syntax is defined like in css as explained [here](https://github.com/obartra/reflex/wiki/Spacing).
+
+`margin` parameter allows specifying `marginTop`, `marginRight`, `marginBottom` and `marginLeft` more succinctly. Like for `<Grid>`, values set represent multiples or fractions of gutter size (`24px`). E.g. `margin={1}` is equivalent to `margin: 24px` in css. Similarly, `margin="1 0"` will set vertical margin to `24px` and horizontal one to `0`. Check the [formats section](https://github.com/obartra/reflex/wiki/Spacing#formats) to see the different valid values.
 
 ### margin[Direction]
 
