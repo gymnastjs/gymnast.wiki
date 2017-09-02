@@ -6,21 +6,21 @@ Note that while `<Grid/>` is a considered a core component, it's actually derive
 
 All parameters are optional
 
-| Parameter     | Type            | Valid Values             | Default   |
-|---------------|-----------------|--------------------------|-----------|
-| align         | String          | top / center / bottom    | stretch   |
-| justify       | String          | left / center / right    | left      |
-| margin        | Array           | 0 / 0.5 / 1 / 2          | [0]       |
-| padding       | Array           | 0 / 0.5 / 1 / 2          | [0]       |
-| size          | Number / String | [1, 12] / fit / auto     | 12        |
-| paddingTop    | Number          | 0 / 0.5 / 1 / 2          | undefined |
-| paddingRight  | Number          | 0 / 0.5 / 1 / 2          | undefined |
-| paddingBottom | Number          | 0 / 0.5 / 1 / 2          | undefined |
-| paddingLeft   | Number          | 0 / 0.5 / 1 / 2          | undefined |
-| marginTop     | Number          | 0 / 0.5 / 1 / 2          | undefined |
-| marginRight   | Number          | 0 / 0.5 / 1 / 2          | undefined |
-| marginBottom  | Number          | 0 / 0.5 / 1 / 2          | undefined |
-| marginLeft    | Number          | 0 / 0.5 / 1 / 2          | undefined |
+| Parameter     | Type                    | Valid Values             | Default   |
+|---------------|-------------------------|--------------------------|-----------|
+| align         | String                  | top / center / bottom    | stretch   |
+| justify       | String                  | left / center / right    | left      |
+| margin        | Array / String / Number | 0 / 0.5 / 1 / 2          | [0]       |
+| padding       | Array / String / Number | 0 / 0.5 / 1 / 2          | [0]       |
+| size          | Number / String         | [1, 12] / fit / auto     | 12        |
+| paddingTop    | Number                  | 0 / 0.5 / 1 / 2          | undefined |
+| paddingRight  | Number                  | 0 / 0.5 / 1 / 2          | undefined |
+| paddingBottom | Number                  | 0 / 0.5 / 1 / 2          | undefined |
+| paddingLeft   | Number                  | 0 / 0.5 / 1 / 2          | undefined |
+| marginTop     | Number                  | 0 / 0.5 / 1 / 2          | undefined |
+| marginRight   | Number                  | 0 / 0.5 / 1 / 2          | undefined |
+| marginBottom  | Number                  | 0 / 0.5 / 1 / 2          | undefined |
+| marginLeft    | Number                  | 0 / 0.5 / 1 / 2          | undefined |
 
 ### Align
 
@@ -40,15 +40,15 @@ There are 2 ways to define separation between Grids, `padding` and `margin`. The
 
 #### Margin
 
-You can define an array of max length 3 where the items determine if half, full, double or no margin should be applied.
+It's a shorthand for setting `marginTop`, `marginRight`, `marginBottom` and `marginLeft` individually. Values set represent multiples or fractions of gutter size (`24px`). E.g. `margin={1}` is equivalent to `margin: 24px` in css. Similarly, `margin="1 0"` will set vertical margin to `24px` and horizontal one to `0`. Check the [formats section](https://github.com/obartra/reflex/wiki/Spacing#formats) to see the different valid values.
 
 #### Padding
 
-You can define an array of max length 3 where the items determine if half, full, double or no padding should be applied.
+It's a shorthand for setting `paddingTop`, `paddingRight`, `paddingBottom` and `paddingLeft` individually. Values set represent multiples or fractions of gutter size (`24px`). E.g. `padding={1}` is equivalent to `padding: 24px` in css. Similarly, `padding="1 0"` will set vertical pading to `24px` and horizontal one to `0`. Check the [formats section](https://github.com/obartra/reflex/wiki/Spacing#formats) to see the different valid values.
 
 #### margin[Direction] / padding[Direction]
 
-A number indicating if half, full, double or no margin / padding should be applied on that direction.
+A number indicating if half, full, double or no margin / padding (0.5, 1, 2, 0, respectively) should be applied on that direction.
 
 ### Size
 
@@ -77,7 +77,7 @@ import { Root, Grid } from 'xn-reflex'
 </Root>
 
 // without Root
-<Grid margin={[0, 0.5]} padding={[0, 1]} />
+<Grid margin={[0, 1.5]} />
   <Grid />
   {/* ... */}
 </Grid>
