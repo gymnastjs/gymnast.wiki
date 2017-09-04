@@ -17,7 +17,7 @@ reflex.initDevMode({ force: true })
 
 Pressing `ctrl+shift+k` or `cmd+shift+k` toggles the top level grid overlay and adds guidelines indicators for subgrids. It looks like this:
 
-<img src="https://github.com/obartra/reflex/blob/master/img/devMode.png" width="400px" />
+<img src="https://github.com/obartra/reflex/blob/master/img/devMode.png" width="500px" />
 
 ## Color Mode
 
