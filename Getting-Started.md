@@ -44,6 +44,10 @@ Also note that inside the Grid of size `8` we have another Grid of size `12`. Th
 
 This example creates a group of `<Layout/>` components to define a header and body sections. Header will be fixed to the top and body will stretch to fit the parent.
 
+## ConfigProvider
+
+Additionally, Reflex can be customized through the usage of `ConfigProvider`. It allows defining additional values that override defaults. Check the [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider) for more info.
+
 ## Other Components
 
 Reflex includes several Components derived from Grid. They are meant as convenience methods and extend or set different default values for `<Grid />`.
