@@ -1,13 +1,13 @@
 ### Usage Guide
 
-- [Intro to Grids](https://github.com/obartra/reflex/wiki/Intro-to-Grids)
 - [Getting Started](https://github.com/obartra/reflex/wiki/Getting-Started)
+- [Intro to Grids](https://github.com/obartra/reflex/wiki/Intro-to-Grids)
 
 Core Components
-- [Layout](https://github.com/obartra/reflex/wiki/Layout)
-- [Grid](https://github.com/obartra/reflex/wiki/Grid)
 - [Base](https://github.com/obartra/reflex/wiki/Base)
 - [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider)
+- [Grid](https://github.com/obartra/reflex/wiki/Grid)
+- [Layout](https://github.com/obartra/reflex/wiki/Layout)
 
 Derived Components
 - [Col](https://github.com/obartra/reflex/wiki/Col)
@@ -15,8 +15,8 @@ Derived Components
 - [Root](https://github.com/obartra/reflex/wiki/Root)
 
 API
-- [Spacing](https://github.com/obartra/reflex/wiki/Spacing)
 - [Dev Mode](https://github.com/obartra/reflex/wiki/Dev-Mode)
+- [Spacing](https://github.com/obartra/reflex/wiki/Spacing)
 
 Other
 - [Responsive Grids](https://github.com/obartra/reflex/wiki/Responsive-Grids)
