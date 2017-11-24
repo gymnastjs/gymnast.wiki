@@ -1,0 +1,1 @@
+ConfigProvider is an optional, pass-through component that allow customizing configuration parameters
