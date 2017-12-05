@@ -1,26 +1,31 @@
 Grid is an infinitely nestable 12 column layout container. By default it has no margins or paddings but they can be added as needed using the `margin` or `padding` parameters. The columns defined are always relative to the container, not the parent element.
 
-Note that while `<Grid/>` is a considered a core component, it's actually derived from [`<Base />`](https://github.com/obartra/reflex/wiki/Base)
-
 ## API
 
-All parameters are optional
+All parameters are optional 
 
-| Parameter     | Type                    | Valid Values             | Default   |
-|---------------|-------------------------|--------------------------|-----------|
-| align         | String                  | top / center / bottom    | stretch   |
-| justify       | String                  | left / center / right    | left      |
-| margin        | Array / String / Number | 0 / 0.5 / 1 / 2          | [0]       |
-| padding       | Array / String / Number | 0 / 0.5 / 1 / 2          | [0]       |
-| size          | Number / String         | [1, 12] / fit / auto     | 12        |
-| paddingTop    | Number                  | 0 / 0.5 / 1 / 2          | undefined |
-| paddingRight  | Number                  | 0 / 0.5 / 1 / 2          | undefined |
-| paddingBottom | Number                  | 0 / 0.5 / 1 / 2          | undefined |
-| paddingLeft   | Number                  | 0 / 0.5 / 1 / 2          | undefined |
-| marginTop     | Number                  | 0 / 0.5 / 1 / 2          | undefined |
-| marginRight   | Number                  | 0 / 0.5 / 1 / 2          | undefined |
-| marginBottom  | Number                  | 0 / 0.5 / 1 / 2          | undefined |
-| marginLeft    | Number                  | 0 / 0.5 / 1 / 2          | undefined |
+| Parameter     | Type                             | Valid Values             | Default   |
+|---------------|----------------------------------|--------------------------|-----------|
+| align         | String / Object                  | top / center / bottom    | stretch   |
+| base          | Number                           |                          | 8         |
+| dev           | Number                           | 1 / 2 / 3 / 4            | undefined |
+| justify       | String / Object                  | left / center / right    | left      |
+| margin        | Array / String / Number / Object |                          | [0]       |
+| padding       | Array / String / Number / Object |                          | [0]       |
+| size          | Number / String / Object         | [1, 12] / fit / auto     | 12        |
+| show          | Array / String                   |                          |           |
+| paddingTop    | Number / String / Object         |                          | undefined |
+| paddingRight  | Number / String / Object         |                          | undefined |
+| paddingBottom | Number / String / Object         |                          | undefined |
+| paddingLeft   | Number / String / Object         |                          | undefined |
+| marginTop     | Number / String / Object         |                          | undefined |
+| marginRight   | Number / String / Object         |                          | undefined |
+| marginBottom  | Number / String / Object         |                          | undefined |
+| marginLeft    | Number / String / Object         |                          | undefined |
+
+Note that the `Object` type defined on the properties above applies only when working with responsive layouts where the keys of the object are [displayAliases](https://github.com/obartra/reflex/wiki/ConfigProvider#displayaliases) and values the value to apply when the resolution matches. For instance `<Grid paddingTop={{ large: 3, small: 2 }} />` is only valid if there is a `large` and a `small` display alias defined.
+
+Also note that all [spacing properties](https://github.com/obartra/reflex/wiki/Spacing) can use spacing aliases to define spacing values.
 
 ### Align
 
@@ -44,11 +49,15 @@ It's a shorthand for setting `marginTop`, `marginRight`, `marginBottom` and `mar
 
 #### Padding
 
-It's a shorthand for setting `paddingTop`, `paddingRight`, `paddingBottom` and `paddingLeft` individually. Values set represent multiples or fractions of gutter size (`24px`). E.g. `padding={1}` is equivalent to `padding: 24px` in css. Similarly, `padding="1 0"` will set vertical pading to `24px` and horizontal one to `0`. Check the [formats section](https://github.com/obartra/reflex/wiki/Spacing#formats) to see the different valid values.
+It's a shorthand for setting `paddingTop`, `paddingRight`, `paddingBottom` and `paddingLeft` individually. Values set represent multiples or fractions of base (`8px`). E.g. `padding={1}` is equivalent to `padding: 8px` in css. Similarly, `padding="1 0"` will set vertical pading to `8px` and horizontal one to `0`.
+
+Spacing aliases can be mixed with non alias values. For instance `margin="L 2 0" is valid and so is `padding={['L', 2, 0]}`.
+
+Check the [formats section](https://github.com/obartra/reflex/wiki/Spacing#formats) to see the different valid values.
 
 #### margin[Direction] / padding[Direction]
 
-A number indicating if half, full, double or no margin / padding (0.5, 1, 2, 0, respectively) should be applied on that direction.
+A number or a spacing alias indicating the margin / padding to apply on that direction as a multiple of `base`.
 
 ### Size
 
