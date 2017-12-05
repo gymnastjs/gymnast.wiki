@@ -13,7 +13,7 @@ All parameters are optional
 | margin        | Array / String / Number / Object |                          | [0]       |
 | padding       | Array / String / Number / Object |                          | [0]       |
 | size          | Number / String / Object         | [1, 12] / fit / auto     | 12        |
-| show          | Array / String                   |                          |           |
+| show          | Array / String                   |                          | undefined |
 | paddingTop    | Number / String / Object         |                          | undefined |
 | paddingRight  | Number / String / Object         |                          | undefined |
 | paddingBottom | Number / String / Object         |                          | undefined |
