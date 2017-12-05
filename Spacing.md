@@ -7,17 +7,17 @@ They follow [css positioning syntax](https://developer.mozilla.org/en-US/docs/We
 > - Three values apply first to top, second to left and right and third to bottom.
 > - Four values apply to top, right, bottom and left in that order (clockwise).
 
-valid values are limited to `0`, `0.5`, `1` and `2`. `0` means no margin, `0.5` means half of the gutter, `1` is the gutter size and `2` is twice that value.
+valid values are limited to numbers as multiples of `base` (e.g. `margin={2}`), they can also be specified as a string (e.g. `margin="2 1"`) or as an array (e.g. `margin={[2, 1]}`).
 
-This value is not configurable for Grids and set to `24px`. If you want to set different a different base, you can do so with the [`<Base/>` Component](https://github.com/obartra/reflex/wiki/Base).
+The `base` value is configurable through [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider) and can also be overwritten by passing a different `base` value (e.g. `<Grid base={2} />`).
 
 For instance:
 
-- `padding={[1]}` adds `24px` of padding around the element.
-- `padding={[0, 0.5, 0, 0]}` adds `12px` of padding to the right of the element
-- `padding={[2, 0]}` adds `48px` of vertical padding but none horizontally
+- `padding={[1]}` adds `8px` of padding around the element.
+- `padding={[0, 0.5, 0, 0]}` adds `4px` of padding to the right of the element
+- `padding={[2, 0]}` adds `16px` of vertical padding but none horizontally
 
-A common value is `[0, 0.5, 1]` which is used for positioning elements within the grid which is what `<Col>` does. To see its usage check the [Autoflow](https://obartra.github.io/reflex/?selectedKind=%20Api&selectedStory=Autoflow) example
+A common value is `[0, gutterSize / 2, gutterSize]` which is used for positioning elements within the grid which is what `<Col>` does. To see its usage check the [Autoflow](https://obartra.github.io/reflex/?selectedKind=%20Api&selectedStory=Autoflow) example
 
 ## Formats
 
@@ -41,6 +41,12 @@ The syntax would then look like:
 ```jsx
 <Grid paddingTop={1} paddingLeft={0.5} />
 ```
+
+## Alias Syntax
+
+All previous examples use numbers or strings as numbers to indicate sizes. This is useful on its own but most of the time, when working on a grid system, you want to rely on a limited set of valid values.
+
+To help on this, reflex allows you to define different [spacing aliases](https://github.com/obartra/reflex/wiki/ConfigProvider). With it you can now replace the numbers with more meaningful spacing values. For instance you could say `margin="XS"` instead of `margin="0.5"`.
 
 ## Implementation
 
