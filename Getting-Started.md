@@ -30,12 +30,12 @@ Also note that inside the Grid of size `8` we have another Grid of size `12`. Th
 ```jsx
 <Layout height="parent">
   <Layout fixed="top">
-    <Grid margin={[0, 1]} padding={[0, 1]}>
+    <Grid margin="0 XS" padding="0 XS">
       <h1>Header</h1>
     </Grid>
   </Layout>
   <Layout height="auto">
-    <Grid margin={[0, 1]} padding={[0, 1]}>
+    <Grid margin="S" padding="S XS">
       <h1>Body</h1>
     </Grid>
   </Layout>
@@ -46,7 +46,7 @@ This example creates a group of `<Layout/>` components to define a header and bo
 
 ## ConfigProvider
 
-Additionally, Reflex can be customized through the usage of `ConfigProvider`. It allows defining additional values that override defaults. Check the [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider) for more info.
+Additionally, Reflex can be customized through the usage of `ConfigProvider`. It allows customizing values and defining aliases. Check the [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider) for more info.
 
 ## Other Components
 
@@ -60,9 +60,8 @@ If your needs differ you are encouraged to define your own wrappers or [submit a
 
 ## Responsive Layouts
 
-Reflex does not support responsive layouts out of the box but it can easily be combined with other packages to achieve the same results. If you want to adapt your layout to multiple resolutions, check [Responsive Grids](https://github.com/obartra/reflex/wiki/Responsive-Grids) for more info.
+Reflex has support for responsive layouts out of the box. If you want to see how to adapt your layout to multiple screen sizes and orientations, check [Responsive Grids](https://github.com/obartra/reflex/wiki/Responsive-Grids) for more info.
 
 ## Dev Mode
 
 To simplify page creation you can use `devMode` which will set different background colors to view box positioning more clearly. You can find more information [here](https://github.com/obartra/reflex/wiki/Dev-Mode)
-
