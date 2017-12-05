@@ -1,38 +1,47 @@
-`ConfigProvider` is an optional, pass-through component that allows customizing Reflex.
+`ConfigProvider` is an optional, pass-through component that allows customizing Reflex's [default values](https://github.com/obartra/reflex/blob/master/src/defaults.json).
 
-## Options
+## Properties
 
-`ConfigProvider` takes the following parameters:
+Any property set through `ConfigProvider` overrides the matching default value entirely. i.e. properties override, they are not merged with default values.
 
-- **spacingAliases** [Object={}]: A key-value object containing the alias as key and the number value as value.
-- **displayAliases** [Object={ small: '-599', medium: '600-899', large: '900-' }]: An object with keys as the alias for the media query names and `-` separated values that indicate the max and min resolution.
-- **base** [Number=24]: The spacing multiplier, any numbers or aliases set on `margin`s or `padding`s are multiplied by it.
+`ConfigProvider` can take any of the following properties:
 
-## Examples
+### base
 
-To see `ConfigProvider` in action, you can check the live demo [here](https://obartra.github.io/reflex/?selectedKind=Grid&selectedStory=Config%20Provider).
-
-Rendering with the default parameters would look like:
+`base` is the core unit used in Reflex. It defaults to `8`. All values provided to reflex are treated as multiples of `base`. e.g. if we wanted to set base to `10px` we would do:
 
 ```js
-<ConfigProvider spacingAliases={{}} base={24} />
+<ConfigProvider base={10} />
 ```
 
-You can find all `ConfigProvider` default values at [defaults.json](https://github.com/obartra/reflex/tree/master/src/defaults.json). 
+Now if we define `<Grid margin={2} />` it becomes something like:
 
-### Base
-
-To customize the different config options, for instance, to set the `base` size to `12` you can do:
-
-```js
-<ConfigProvider base={12} />
+```css
+margin: calc(10px * 2);
 ```
 
-Any `Grid` components in it will now use `12` as `base`. That means that any child `<Grid margin={1} />` will have a `12px` margin on `Grid` on all directions.
+### spacingAliases
 
-### Spacing Aliases
+`spacingAliases` allow defining [margin and padding values](https://github.com/obartra/reflex/wiki/Spacing) as variables. With them, you can specify `margin="M"` instead of `margin={2}`. This enables a single language with design that helps prevent pixel pushing by abstracting pixel values to a spacing system and limiting valid values.
 
-You can define spacing aliases (for `margin` / `padding`) like this:
+`spacingAliases` are defined as a key-value object where the aliases are keys and the values are `base` multipliers. In other words, values are multiples of the `base` size. E.g. if `base` is `8` and alias `M` is set to `2`, then `M` will equal `8 * 2 = 16px`.
+
+`spacingAliases` can be used on all spacing props.
+
+The following defaults are provided:
+
+| Alias | Value |
+| ----- | ----- |
+| XS    | 0.5   |
+| S     | 1     |
+| M     | 2     |
+| L     | 3     |
+| XL    | 4     |
+| 2XL   | 6     |
+
+Half sizes (e.g. `S/2` is `0.5`) for values greater than `XS` are included as well.
+
+If you want to customize these defaults, you could define:
 
 ```js
 <ConfigProvider spacingAliases={{ Big: 1.5, Small: 0.5, Regular: 1 }} base={24}>
@@ -41,11 +50,33 @@ You can define spacing aliases (for `margin` / `padding`) like this:
 </ConfigProvider>
 ```
 
-This allows you to define aliases for common sizes, helping reduce sizing mistakes and giving meaningful values to sizes.
+### displayAliases
 
-### Display Aliases
+`displayAliases` is how `Reflex` enables responsive layouts. It's an object that contains aliases as keys and an object defining the relevant media queries as value.
 
-By default components are always rendered but you can also hide or show them based on screen width media queries. 
+For instance, the object below would define an alias named `"smallLandscape"` that applies when the device is in landscape mode *and* the screen width is `600px` or below
+
+```javascript
+{
+  "smallLandscape": {
+    "maxWidth": "600px",
+    "orientation": "landscape"
+  },
+  // ...
+}
+```
+
+The following keys are supported: `minWidth`, `maxWidth`, `minHeight`, `maxHeight`, `aspectRatio` and `orientation`, and the following defaults are provided:
+
+| Alias  | Value                                        |
+| ------ | -------------------------------------------- |
+| small  | { "maxWidth": "599px" }                      |
+| medium | { "minWidth": "600px", "maxWidth": "899px" } |
+| large  | { "minWidth": "900px" }                      |
+
+These values can be consumed in 2 ways: through the `show` property on `Grid` and `Layout` components and using the object format for properties that allow it (e.g. `<Grid size={{ small: 4, large: 6 }} />`).
+
+By default components are always rendered but you can also hide or show them based on screen width media queries. For instance:
 
 ```js
   <Grid show="large">Only visible on large screen widths</Grid>
@@ -53,10 +84,14 @@ By default components are always rendered but you can also hide or show them bas
   <Grid>Always visible</Grid<
 ```
 
-If you want to define different aliases for media queries, you can set a different `displayAliases` value on `ConfigProvider` like this:
+And customizing the aliases:
 
 ```js
-<ConfigProvider displayAliases={{ XL: '801-', L: '601-800', M: '-600' }} base={24}>
+<ConfigProvider displayAliases={{
+  XL: { minWidth: '801px' },
+  L: { minWidth: '601px', maxWidth: '800px' },
+  M: { maxWidth: '600px' }
+}} base={24}>
   <Grid show="XL">Only visible on XL screen widths</Grid>
   <Grid show={['L', 'M']}>Only visible on L and M screen widths</Grid>
   <Grid>Always visible</Grid<
