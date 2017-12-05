@@ -33,6 +33,16 @@ Vertically aligns the contents of the `Grid`:
 
 [<img src="https://github.com/obartra/reflex/blob/master/img/align.png" width="300" />](https://obartra.github.io/reflex/?selectedKind=%20Grid&selectedStory=Align)
 
+### Base
+
+Indicates the default value to multiply spacing values with. i.e. if base is `8`, a `margin={2}` value becomes `margin: 16px`.
+
+The default is `8` but it can be changed through [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider). `base` should rarely need to be changed directly on a given component since the goal is for it to be consistent with the rest of the grid.
+
+### Dev
+
+`dev` is ignored in the production build but in dev mode sets different background and text colors to help make sure elements align to the grid when dev mode is enabled. Check the [dev mode](https://github.com/obartra/reflex/wiki/Dev-Mode) section for details.
+
 ### Justify
 
 Horizontally aligns the contents of the `Grid`
