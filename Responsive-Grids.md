@@ -11,14 +11,19 @@ This is really convenient for static sites but less so for single page apps wher
 To achieve responsive layouts, Reflex defines some `displayAliases` for you as detailed in the [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider#display-aliases). With them you can now:
 
 ```jsx
-    <Grid show="large">Visible on large screens</Grid>
-    <Grid show={['medium', 'small']}>Visible on medium or small screens</Grid>
-  </MediaQuery>
+<Grid show="large">Visible on large screens</Grid>
+<Grid show={['medium', 'small']}>Visible on medium or small screens</Grid>
 ```
 
-If you want to define custom sizes you can use `ConfigProvider` and provide custom display aliases.
+Some properties also allow passing an Object that customizes the behavior depending on the resolution. For instance:
 
-This approach is inspired on [react-responsive](https://github.com/contra/react-responsive) but has a smaller footprint at the expense of supporting only min/max width media queries. If you want more flexibility you can use `react-responsive` like follows:
+```jsx
+<Grid size={{ large: 6, medium: 4, small: 2 }}>Always visible but size changes depending on screen size</Grid>
+```
+
+If you want to define custom breakpoints you can use `ConfigProvider` and provide custom display aliases.
+
+The first approach is inspired on [react-responsive](https://github.com/contra/react-responsive) but has a smaller footprint at the expense of supporting a limited set of media queries. If you want more flexibility you can use `react-responsive` like follows:
 
 ```jsx
 <MediaQuery minDeviceWidth={1224}>
