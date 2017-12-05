@@ -4,7 +4,6 @@
 - [Intro to Grids](https://github.com/obartra/reflex/wiki/Intro-to-Grids)
 
 Core Components
-- [Base](https://github.com/obartra/reflex/wiki/Base)
 - [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider)
 - [Grid](https://github.com/obartra/reflex/wiki/Grid)
 - [Layout](https://github.com/obartra/reflex/wiki/Layout)
