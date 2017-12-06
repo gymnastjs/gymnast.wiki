@@ -21,7 +21,7 @@ Other
 - [Responsive Grids](https://github.com/obartra/reflex/wiki/Responsive-Grids)
 - [Yet Another Grid System](https://github.com/obartra/reflex/wiki/Yet-Another-Grid-System)
 
-Reflex Error Codes
+Error Codes
 - [INVALIDCSSPROP](https://github.com/obartra/reflex/wiki/INVALIDCSSPROP)
 - [INVALIDMEDIAKEY](https://github.com/obartra/reflex/wiki/INVALIDMEDIAKEY)
 - [INVALIDSPACINGTYPE](https://github.com/obartra/reflex/wiki/INVALIDSPACINGTYPE)
