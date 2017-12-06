@@ -22,10 +22,11 @@ Other
 - [Yet Another Grid System](https://github.com/obartra/reflex/wiki/Yet-Another-Grid-System)
 
 Errors
+- [INVALIDCSSPROP](https://github.com/obartra/reflex/wiki/INVALIDCSSPROP)
+- [INVALIDMEDIAKEY](https://github.com/obartra/reflex/wiki/INVALIDMEDIAKEY)
+- [INVALIDSPACINGTYPE](https://github.com/obartra/reflex/wiki/INVALIDSPACINGTYPE)
 - [MIXEDSPACING](https://github.com/obartra/reflex/wiki/MIXEDSPACING)
 - [TOOMANYSPACINGVALUES](https://github.com/obartra/reflex/wiki/TOOMANYSPACINGVALUES)
-- [INVALIDSPACINGTYPE](https://github.com/obartra/reflex/wiki/INVALIDSPACINGTYPE)
-- [INVALIDCSSPROP](https://github.com/obartra/reflex/wiki/INVALIDCSSPROP)
 
 ### Development Guide
 - [Contributing](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)
