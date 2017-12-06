@@ -25,7 +25,7 @@ Errors
 - [MIXEDSPACING](https://github.com/obartra/reflex/wiki/MIXEDSPACING)
 - [TOOMANYSPACINGVALUES](https://github.com/obartra/reflex/wiki/TOOMANYSPACINGVALUES)
 - [INVALIDSPACINGTYPE](https://github.com/obartra/reflex/wiki/INVALIDSPACINGTYPE)
-- [INVALIDCSSPROP)(https://github.com/obartra/reflex/wiki/INVALIDCSSPROP)
+- [INVALIDCSSPROP](https://github.com/obartra/reflex/wiki/INVALIDCSSPROP)
 
 ### Development Guide
 - [Contributing](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)
