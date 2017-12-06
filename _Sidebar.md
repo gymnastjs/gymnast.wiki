@@ -26,6 +26,7 @@ Error Codes
 - [INVALIDMEDIAKEY](https://github.com/obartra/reflex/wiki/INVALIDMEDIAKEY)
 - [INVALIDSPACINGTYPE](https://github.com/obartra/reflex/wiki/INVALIDSPACINGTYPE)
 - [MIXEDSPACING](https://github.com/obartra/reflex/wiki/MIXEDSPACING)
+- [NOMATCHMEDIA](https://github.com/obartra/reflex/wiki/NOMATCHMEDIA)
 - [TOOMANYSPACINGVALUES](https://github.com/obartra/reflex/wiki/TOOMANYSPACINGVALUES)
 
 ### Development Guide
