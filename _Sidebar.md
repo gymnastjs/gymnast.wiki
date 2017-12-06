@@ -24,10 +24,10 @@ Other
 Error Codes
 - [INVALIDCSSPROP](https://github.com/obartra/reflex/wiki/INVALIDCSSPROP)
 - [INVALIDMEDIAKEY](https://github.com/obartra/reflex/wiki/INVALIDMEDIAKEY)
-- [INVALIDSPACINGTYPE](https://github.com/obartra/reflex/wiki/INVALIDSPACINGTYPE)
+- [INVALIDSPACING](https://github.com/obartra/reflex/wiki/INVALIDSPACING)
 - [MIXEDSPACING](https://github.com/obartra/reflex/wiki/MIXEDSPACING)
 - [NOMATCHMEDIA](https://github.com/obartra/reflex/wiki/NOMATCHMEDIA)
-- [TOOMANYSPACINGVALUES](https://github.com/obartra/reflex/wiki/TOOMANYSPACINGVALUES)
+- [TOOMANYSPACEVAL](https://github.com/obartra/reflex/wiki/TOOMANYSPACEVAL)
 
 ### Development Guide
 - [Contributing](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)
