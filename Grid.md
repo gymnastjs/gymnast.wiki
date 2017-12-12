@@ -43,7 +43,7 @@ The default is `8` but it can be changed through [ConfigProvider](https://github
 
 ### InnerRef
 
-`innerRef` is used to pass a [ref](https://reactjs.org/docs/refs-and-the-dom.html) to the Grid Component.
+`innerRef` is used to pass a [ref](https://reactjs.org/docs/refs-and-the-dom.html) to the underlying div within Grid Component.
 
 ### Justify
 
