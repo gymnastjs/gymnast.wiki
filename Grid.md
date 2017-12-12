@@ -10,7 +10,7 @@ All parameters are optional
 |---------------|----------------------------------|--------------------------|-----------|
 | align         | String / Object                  | top / center / bottom    | stretch   |
 | base          | Number                           |                          | 8         |
-| dev           | Number                           | 1 / 2 / 3 / 4            | undefined |
+| innerRef      | Function                         |                          | undefined |
 | justify       | String / Object                  | left / center / right    | left      |
 | margin        | Array / String / Number / Object |                          | [0]       |
 | padding       | Array / String / Number / Object |                          | [0]       |
@@ -41,13 +41,13 @@ Indicates the default value to multiply spacing values with. i.e. if base is `8`
 
 The default is `8` but it can be changed through [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider). `base` should rarely need to be changed directly on a given component since the goal is for it to be consistent with the rest of the grid.
 
-### Dev
+### InnerRef
 
-`dev` is ignored in the production build but in dev mode sets different background and text colors to help make sure elements align to the grid when dev mode is enabled. Check the [dev mode](https://github.com/obartra/reflex/wiki/Dev-Mode) section for details.
+`innerRef` is used to pass a [ref](https://reactjs.org/docs/refs-and-the-dom.html) to the Grid Component.
 
 ### Justify
 
-Horizontally aligns the contents of the `Grid`
+Horizontally aligns the contents of the `Grid`.
 
 [<img src="https://github.com/obartra/reflex/blob/master/img/justify.png" width="300" />](https://obartra.github.io/reflex/?selectedKind=%20Grid&selectedStory=Justify)
 
