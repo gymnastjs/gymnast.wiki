@@ -10,20 +10,20 @@ All parameters are optional
 |---------------|----------------------------------|--------------------------|-----------|
 | align         | String / Object                  | top / center / bottom    | stretch   |
 | base          | Number                           |                          | 8         |
-| innerRef      | Function                         |                          | undefined |
+| innerRef      | Function                         |                          |           |
 | justify       | String / Object                  | left / center / right    | left      |
 | margin        | Array / String / Number / Object |                          | [0]       |
 | padding       | Array / String / Number / Object |                          | [0]       |
 | size          | Number / String / Object         | [1, 12] / fit / auto     | 12        |
-| show          | Array / String                   |                          | undefined |
-| paddingTop    | Number / String / Object         |                          | undefined |
-| paddingRight  | Number / String / Object         |                          | undefined |
-| paddingBottom | Number / String / Object         |                          | undefined |
-| paddingLeft   | Number / String / Object         |                          | undefined |
-| marginTop     | Number / String / Object         |                          | undefined |
-| marginRight   | Number / String / Object         |                          | undefined |
-| marginBottom  | Number / String / Object         |                          | undefined |
-| marginLeft    | Number / String / Object         |                          | undefined |
+| show          | Array / String                   |                          |           |
+| paddingTop    | Number / String / Object         |                          |           |
+| paddingRight  | Number / String / Object         |                          |           |
+| paddingBottom | Number / String / Object         |                          |           |
+| paddingLeft   | Number / String / Object         |                          |           |
+| marginTop     | Number / String / Object         |                          |           |
+| marginRight   | Number / String / Object         |                          |           |
+| marginBottom  | Number / String / Object         |                          |           |
+| marginLeft    | Number / String / Object         |                          |           |
 
 Note that the `Object` type defined on the properties above applies only when working with responsive layouts where the keys of the object are [displayAliases](https://github.com/obartra/reflex/wiki/ConfigProvider#displayaliases) and values the value to apply when the resolution matches. For instance `<Grid paddingTop={{ large: 3, small: 2 }} />` is only valid if there is a `large` and a `small` display alias defined.
 
