@@ -43,6 +43,10 @@ Height determines how a `<Layout/>` element grows vertically. There are 3 valid 
   - Behaves like `size="auto"` on `<Grid>` but for vertical spacing.
   - [Example](https://obartra.github.io/reflex/?selectedKind=%20Layout&selectedStory=Auto)
 
+### Spacing
+
+There are 2 ways to define separation between Grids, `padding` and `margin`. They are both defined following css syntax as explained [here](https://github.com/obartra/reflex/wiki/Spacing).
+
 #### Margin
 
 It's a shorthand for setting `marginTop`, `marginRight`, `marginBottom` and `marginLeft` individually. Values set represent multiples or fractions of base (`8px`). E.g. `margin={1}` is equivalent to `margin: 8px` in css. Similarly, `margin="1 0"` will set vertical margin to `24px` and horizontal one to `0`. Check the [formats section](https://github.com/obartra/reflex/wiki/Spacing#formats) to see the different valid values.
