@@ -1,4 +1,4 @@
-Grid is an infinitely nestable 12 column layout container. By default it has no margins or paddings but they can be added as needed using the `margin` or `padding` parameters. The columns defined are always relative to the container, not the parent element.
+`<Grid />` is an infinitely nestable 12 column layout container. By default it has no margins or paddings but they can be added as needed using the `margin` or `padding` parameters. The columns defined are always relative to the container, not the parent element.
 
 It is available both, as a HOC (see [asGrid](https://github.com/obartra/reflex/blob/master/src/grid/asGrid.js)) and as an individual component (see [Grid](https://github.com/obartra/reflex/blob/master/src/grid/index.js)).
 
