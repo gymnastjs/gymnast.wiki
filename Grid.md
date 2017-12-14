@@ -57,13 +57,15 @@ There are 2 ways to define separation between Grids, `padding` and `margin`. The
 
 #### Margin
 
-It's a shorthand for setting `marginTop`, `marginRight`, `marginBottom` and `marginLeft` individually. Values set represent multiples or fractions of gutter size (`24px`). E.g. `margin={1}` is equivalent to `margin: 24px` in css. Similarly, `margin="1 0"` will set vertical margin to `24px` and horizontal one to `0`. Check the [formats section](https://github.com/obartra/reflex/wiki/Spacing#formats) to see the different valid values.
+It's a shorthand for setting `marginTop`, `marginRight`, `marginBottom` and `marginLeft` individually. Values set represent multiples or fractions of base (`8px`). E.g. `margin={1}` is equivalent to `margin: 8px` in css. Similarly, `margin="1 0"` will set vertical margin to `24px` and horizontal one to `0`. Check the [formats section](https://github.com/obartra/reflex/wiki/Spacing#formats) to see the different valid values.
+
+Spacing aliases can be mixed with non alias values. For instance `margin="L 2 0" is valid and so is `margin={['L', 2, 0]}`.
 
 #### Padding
 
 It's a shorthand for setting `paddingTop`, `paddingRight`, `paddingBottom` and `paddingLeft` individually. Values set represent multiples or fractions of base (`8px`). E.g. `padding={1}` is equivalent to `padding: 8px` in css. Similarly, `padding="1 0"` will set vertical pading to `8px` and horizontal one to `0`.
 
-Spacing aliases can be mixed with non alias values. For instance `margin="L 2 0" is valid and so is `padding={['L', 2, 0]}`.
+Spacing aliases can be mixed with non alias values. For instance `padding="L 2 0" is valid and so is `padding={['L', 2, 0]}`.
 
 Check the [formats section](https://github.com/obartra/reflex/wiki/Spacing#formats) to see the different valid values.
 
