@@ -1,4 +1,4 @@
-`<Layout />` Component allows positioning of stackable, full width, page sections. Code is available [here](https://github.com/obartra/reflex/blob/master/src/layout.hoc.js).
+`<Layout />` Component allows positioning of stackable, full width, page sections. Code is available [here](https://github.com/obartra/reflex/blob/master/src/layout/asLayout.js).
 
 It divides the page in sections like header, body and footer sections. The different stories within the "Layout" section of the [storybook demo](https://obartra.github.io/reflex/?selectedKind=%20Layout) showcase its usage.
 
