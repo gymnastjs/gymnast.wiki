@@ -6,16 +6,24 @@ It divides the page in sections like header, body and footer sections. The diffe
 
 All parameters are optional
 
-| Parameter     | Type                    | Valid Values                   | Default   |
-|---------------|-------------------------|--------------------------------|-----------|
-| fixed         | String                  | top / bottom / undefined       | undefined |
-| margin        | Array / String / Number | 0 / 0.5 / 1 / 2                | [0]       |
-| overflow      | String                  | scrollbars / undefined         | undefined |
-| height        | String                  | parent / auto / fit            | fit       |
-| marginTop     | Number                  | 0 / 0.5 / 1 / 2                | undefined |
-| marginRight   | Number                  | 0 / 0.5 / 1 / 2                | undefined |
-| marginBottom  | Number                  | 0 / 0.5 / 1 / 2                | undefined |
-| marginLeft    | Number                  | 0 / 0.5 / 1 / 2                | undefined |
+| Parameter     | Type                             | Valid Values             | Default   |
+|---------------|----------------------------------|--------------------------|-----------|
+| base          | Number                           |                          | 8         |
+| innerRef      | Function                         |                          |           |
+| fixed         | String                           | top / bottom / undefined |           |
+| margin        | Array / String / Number / Object |                          | [0]       |
+| padding       | Array / String / Number / Object |                          | [0]       |
+| show          | Array / String                   |                          |           |
+| paddingTop    | Number / String / Object         |                          |           |
+| paddingRight  | Number / String / Object         |                          |           |
+| paddingBottom | Number / String / Object         |                          |           |
+| paddingLeft   | Number / String / Object         |                          |           |
+| marginTop     | Number / String / Object         |                          |           |
+| marginRight   | Number / String / Object         |                          |           |
+| marginBottom  | Number / String / Object         |                          |           |
+| marginLeft    | Number / String / Object         |                          |           |
+| overflow      | String                           | scrollbars / undefined   |           |
+| height        | String                           | parent / auto / fit      | fit       |
 
 ### Height
 
@@ -35,15 +43,23 @@ Height determines how a `<Layout/>` element grows vertically. There are 3 valid 
   - Behaves like `size="auto"` on `<Grid>` but for vertical spacing.
   - [Example](https://obartra.github.io/reflex/?selectedKind=%20Layout&selectedStory=Auto)
 
-### Margin
+#### Margin
 
-Margin syntax is defined like in css as explained [here](https://github.com/obartra/reflex/wiki/Spacing).
+It's a shorthand for setting `marginTop`, `marginRight`, `marginBottom` and `marginLeft` individually. Values set represent multiples or fractions of base (`8px`). E.g. `margin={1}` is equivalent to `margin: 8px` in css. Similarly, `margin="1 0"` will set vertical margin to `24px` and horizontal one to `0`. Check the [formats section](https://github.com/obartra/reflex/wiki/Spacing#formats) to see the different valid values.
 
-`margin` parameter allows specifying `marginTop`, `marginRight`, `marginBottom` and `marginLeft` more succinctly. Like for `<Grid>`, values set represent multiples or fractions of gutter size (`24px`). E.g. `margin={1}` is equivalent to `margin: 24px` in css. Similarly, `margin="1 0"` will set vertical margin to `24px` and horizontal one to `0`. Check the [formats section](https://github.com/obartra/reflex/wiki/Spacing#formats) to see the different valid values.
+Spacing aliases can be mixed with non alias values. For instance `margin="L 2 0" is valid and so is `margin={['L', 2, 0]}`.
 
-### margin[Direction]
+#### Padding
 
-A number indicating if half, full, double or no margin should be applied on that direction.
+It's a shorthand for setting `paddingTop`, `paddingRight`, `paddingBottom` and `paddingLeft` individually. Values set represent multiples or fractions of base (`8px`). E.g. `padding={1}` is equivalent to `padding: 8px` in css. Similarly, `padding="1 0"` will set vertical pading to `8px` and horizontal one to `0`.
+
+Spacing aliases can be mixed with non alias values. For instance `padding="L 2 0" is valid and so is `padding={['L', 2, 0]}`.
+
+Check the [formats section](https://github.com/obartra/reflex/wiki/Spacing#formats) to see the different valid values.
+
+#### margin[Direction] / padding[Direction]
+
+A number or a spacing alias indicating the margin / padding to apply on that direction as a multiple of `base`.
 
 ### Overflow
 
