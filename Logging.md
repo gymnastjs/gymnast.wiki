@@ -18,7 +18,11 @@ import { log } from 'xn-reflex'
 const newLogger = {
   info: () => null,
   warn: () => null,
-  error: async (...err) => await fetch('/report', { method: "post", body: JSON.stringify(err) })
+  error: async (...err) => 
+    await fetch('/report', {
+      method: "post",
+      body: JSON.stringify(err)
+    })
 }
 
 log.setLogger(newLogger)
