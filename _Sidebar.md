@@ -17,6 +17,7 @@ Derived Components
 API
 - [Dev Mode](https://github.com/obartra/reflex/wiki/Dev-Mode)
 - [Spacing](https://github.com/obartra/reflex/wiki/Spacing)
+- [Logging](https://github.com/obartra/reflex/wiki/Logging)
 
 Other
 - [Responsive Grids](https://github.com/obartra/reflex/wiki/Responsive-Grids)
