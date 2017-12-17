@@ -24,6 +24,7 @@ Other
 - [CSP](https://github.com/obartra/reflex/wiki/CSP)
 
 Error Codes
+- [INVALIDLOGLEVEL](https://github.com/obartra/reflex/wiki/INVALIDLOGLEVEL)
 - [INVALIDMEDIAKEY](https://github.com/obartra/reflex/wiki/INVALIDMEDIAKEY)
 - [INVALIDSPACING](https://github.com/obartra/reflex/wiki/INVALIDSPACING)
 - [MIXEDSPACING](https://github.com/obartra/reflex/wiki/MIXEDSPACING)
