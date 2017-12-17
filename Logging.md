@@ -1,6 +1,6 @@
 Reflex includes a simple logger that can be customized to match your needs.
 
-By default it uses `console` and reports all warnings and errors. The production build only includes the error code (you can find descriptions [here](https://github.com/obartra/reflex/wiki/Debugging)). The development one also include the error description and a link to its respective wiki page.
+By default it uses `console` and reports all warnings and errors. The production build only includes the error code (you can find descriptions [here](https://github.com/obartra/reflex/wiki/Debugging)). The development one also includes a short description and link to its respective wiki page.
 
 To change the logging level you can call `log.setLevel` like this:
 
