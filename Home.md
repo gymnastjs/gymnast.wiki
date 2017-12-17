@@ -11,3 +11,4 @@ To get started with Reflex, check the [Getting Started](https://github.com/obart
 
 - [Contributing](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)
 - [Screenshots](https://github.com/obartra/reflex/wiki/Screenshots)
+- [Debugging](https://github.com/obartra/reflex/wiki/Debugging)
