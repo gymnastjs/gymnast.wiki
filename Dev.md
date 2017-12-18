@@ -1,54 +1,39 @@
-Reflex dev mode consists of 2 tools: overlay and color modes. To initialize them, you need to invoke `initDevMode`:
+Reflex `<Dev />` components provides an overlay to validate adherence to the grid. During development, import and append `<Dev/>` to your pages. It doesn't render anything by default but pressing `ctrl+shift+k` or `cmd+shift+k` will toggle it.
 
-```js
-import reflex from 'xn-reflex'
-import 'xn-reflex/dist/reflex.css'
+```jsx
+import * as React from 'react'
+import { Dev } from 'xn-reflex'
 
-reflex.initDevMode()
+export default function MyPage() {
+  return (<>
+    <Dev />
+    {/* other components */}
+  </>)
+}
 ```
 
-This registers the keybindings to toggle both modes. Dev mode is only enabled when `process.env.NODE_ENV !== 'production'` to prevent it from accidentally being shown in production. If you really want it in production you can set `force` to `true`:
-
-```js
-reflex.initDevMode({ force: true })
-```
-
-## Overlay Mode
-
-Pressing `ctrl+shift+k` or `cmd+shift+k` toggles the top level grid overlay and adds guidelines indicators for subgrids. It looks like this:
+This adds the `<Dev/>` component to your page and it looks something like:
 
 <img src="https://github.com/obartra/reflex/blob/master/img/devMode.png" width="500px" />
 
-## Color Mode
+## Customization
 
-Pressing `ctrl+shift+s` or `cmd+shift+s` toggles the background color dev mode. It sets the background color of specific `<Grid />` or other `<Layout />` elements to quickly visualize box boundaries and margins.
-
-Color mode on its own has no effect unless `<Grid />` or `<Layout />` components specify a `dev` property with a `1`, `2`, `3`, `4` or `5` value. The number indicates the color the `<Grid />` will be painted when the color dev mode is enabled.
+If `cmd/ctrl+shift+k` is not a convenient key binding you can customize the default behavior with:
 
 ```jsx
-<Grid dev={1}>1</Grid>
-<Grid dev={2}>2</Grid>
-<Grid dev={3}>3</Grid>
-<Grid dev={4}>4</Grid>
-<Grid dev={5}>5</Grid>
+import * as React from 'react'
+import { Dev } from 'xn-reflex'
+
+export const MyCustomDev = () => <Dev keyCode={'R'.charCodeAt(0)} useCtrl={false} useShift={false} />
 ```
 
-Will be rendered as:
 
-<img src="https://github.com/obartra/reflex/blob/master/img/colors.png" width="500px" />
+## Production Build
 
-## API
+`<Dev/>` is replaced with a [no-op](https://en.wikipedia.org/wiki/NOP) for production builds (when `process.env.NODE_ENV === 'production'`).
 
-```js
-const { toggleOverlay, toggleColor, register, unregister = reflex.initDevMode({
-  colorKeyCode: 83,
-  overlayKeyCode: 75,
-  useCtrl: true,
-  useShift: true,
-  force: false
-})
-```
+This is done for both, to optimize the bundle size and to avoid accidentally shipping the layout toggle mode.
 
-`toggleOverlay` and `toggleColor` can be used to toggle both modes programmatically. `register` and `unregister` bind and unbind the keyboard events. Note that calling `initDevMode` already runs register so you don't need to call it again. `register` is meant to be used only after calling `unregister` to remove the keybindings. The usage of these methods should be relatively rare given that `reflex.initDevMode()` already sets the key bindings for you on development and removes them on production.
+## Limitations
 
-If `cmd/ctrl+shift+s` and `cmd/ctrl+shift+k` are not convenient key bindings you can customize them by setting a different `colorKeyCode` or `overlayKeyCode`. Additionally, if you don't want to have to use the `ctrl/cmd` key or `shift` to enable both modes you can toggle `useCtrl` and `useShift`, respectively.
+`<Dev/>` only works on React 16+ since it relies on [React Portals](https://reactjs.org/docs/portals.html) to implement the top level overlay.
