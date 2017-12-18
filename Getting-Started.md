@@ -64,4 +64,4 @@ Reflex has support for responsive layouts out of the box. If you want to see how
 
 ## Dev Mode
 
-To simplify page creation you can use `devMode` which will create a top level grid to have positioning guides. You can find more information [here](https://github.com/obartra/reflex/wiki/Dev-Mode)
+To simplify page creation you can use the `<Dev />` component which will create a top level grid to have positioning guides. You can find more information [here](https://github.com/obartra/reflex/wiki/Dev).
