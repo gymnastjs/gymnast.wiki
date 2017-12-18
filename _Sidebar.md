@@ -8,14 +8,12 @@ Core Components
 - [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider)
 - [Grid](https://github.com/obartra/reflex/wiki/Grid)
 - [Layout](https://github.com/obartra/reflex/wiki/Layout)
-
-Derived Components
 - [Col](https://github.com/obartra/reflex/wiki/Col)
 - [Offset](https://github.com/obartra/reflex/wiki/Offset)
 - [Root](https://github.com/obartra/reflex/wiki/Root)
+- [Dev](https://github.com/obartra/reflex/wiki/Dev-Mode)
 
 API
-- [Dev Mode](https://github.com/obartra/reflex/wiki/Dev-Mode)
 - [Spacing](https://github.com/obartra/reflex/wiki/Spacing)
 - [Logging](https://github.com/obartra/reflex/wiki/Logging)
 
