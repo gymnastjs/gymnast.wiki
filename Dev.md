@@ -24,7 +24,11 @@ If `cmd/ctrl+shift+k` is not a convenient key binding you can customize the defa
 import * as React from 'react'
 import { Dev } from 'xn-reflex'
 
-export const MyCustomDev = () => <Dev keyCode={'R'.charCodeAt(0)} useCtrl={false} useShift={false} />
+export const MyCustomDev = () => (<Dev
+  keyCode={'R'.charCodeAt(0)}
+  useCtrl={false}
+  useShift={false}
+/>)
 ```
 
 
