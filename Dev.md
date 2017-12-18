@@ -34,9 +34,11 @@ export const MyCustomDev = () => (<Dev
 
 ## Production Build
 
-`<Dev/>` is replaced with a [no-op](https://en.wikipedia.org/wiki/NOP) for production builds (when `process.env.NODE_ENV === 'production'`).
+`<Dev/>` is replaced with a [no-op](https://en.wikipedia.org/wiki/NOP) for production builds. 
 
 This is done for both, to optimize the bundle size and to avoid accidentally shipping the layout toggle mode.
+
+To read more about how Reflex optimizes production builds, check the [Production Builds section](https://github.com/obartra/reflex/wiki/Production-Builds)
 
 ## Limitations
 
