@@ -52,11 +52,11 @@ Additionally, Reflex can be customized through the usage of `ConfigProvider`. It
 
 Reflex includes several Components derived from Grid. They are meant as convenience methods and extend or set different default values for `<Grid />`.
 
-If your needs differ you are encouraged to define your own wrappers or [submit a PR](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)! Provided derived components are available [here](https://github.com/obartra/reflex/tree/master/src/derived).
+If your needs differ you are encouraged to define your own wrappers or [submit a PR](https://github.com/obartra/reflex/blob/master/CONTRIBUTING.md)!
 
-- Offset: [source](https://github.com/obartra/reflex/blob/master/src/derived/offset.js), [wiki](https://github.com/obartra/reflex/wiki/Offset)
-- Root: [source](https://github.com/obartra/reflex/blob/master/src/derived/root.js), [wiki](https://github.com/obartra/reflex/wiki/Root)
-- Col: [source](https://github.com/obartra/reflex/blob/master/src/derived/col.js), [wiki](https://github.com/obartra/reflex/wiki/Col)
+- Offset: [source](https://github.com/obartra/reflex/blob/master/src/offset/index.js), [wiki](https://github.com/obartra/reflex/wiki/Offset)
+- Root: [source](https://github.com/obartra/reflex/blob/master/src/root/index.js), [wiki](https://github.com/obartra/reflex/wiki/Root)
+- Col: [source](https://github.com/obartra/reflex/blob/master/src/col/index.js), [wiki](https://github.com/obartra/reflex/wiki/Col)
 
 ## Responsive Layouts
 
