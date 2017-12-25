@@ -6,10 +6,10 @@ Reflex is composed of 2 main Components (Grid and Layout):
 
 ## Grid
 
-[Grid](https://github.com/obartra/reflex/wiki/Grid) is an infinitely nestable 12 column layout container.
+[Grid](https://github.com/obartra/reflex/wiki/Grid) is an infinitely nestable column layout container. It defaults to 12 columns.
 
 ```jsx
-<Grid> {/* no size defaults to 12*/}
+<Grid> {/* no size defaults to max (12) */}
   <Grid size={4}>A 4 column grid</Grid>
   <Grid size={8}>
     <Grid size={12}>foo</Grid>
@@ -20,6 +20,15 @@ Reflex is composed of 2 main Components (Grid and Layout):
 This will render a `<Grid>` that itself contains 2 Grids, a size `4` and a size `8` one. Since `4 + 8 = 12`, this takes the full width of the parent one. We can add more `<Grid>` elements and they'll just overflow to the next row as seen [here](https://obartra.github.io/reflex/?selectedKind=%20Grid&selectedStory=Autoflow).
 
 Also note that inside the Grid of size `8` we have another Grid of size `12`. These `12` columns are relative to the size of `<Grid size={8} />`. That's the nestable part. Every time you create a new `<Grid />` it defines 12 new columns within itself.
+
+If you want a different column layout, you can customize it through [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider):
+
+```jsx
+<ConfigProvider columns={15}>
+  <Grid /> { /* Now size defaults to 15 */ }
+  <Grid size={14} />
+</ConfigProvider>
+```
 
 ## Layout
 
