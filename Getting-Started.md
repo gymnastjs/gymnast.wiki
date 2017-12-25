@@ -55,7 +55,7 @@ This example creates a group of `<Layout/>` components to define a header and bo
 
 ## ConfigProvider
 
-Additionally, Reflex can be customized through the usage of `ConfigProvider`. It allows customizing values and defining aliases. Check the [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider) for more info.
+Additionally, Reflex can be customized through the usage of this component. It allows changing internal properties like the number of columns or the gutter size and defining aliases for media queries. Check the [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider) section for more info.
 
 ## Other Components
 
