@@ -41,14 +41,19 @@ A full width (2 out of 2 columns) would then be defined as:
 We can generalize it as:
 
 ```css
-width: calc( var(--column) / var(--totalColumns) * 100% - var(--gutter) * (var(--column) - 1));
+.col {
+  width: calc(
+    var(--column) / var(--totalColumns) * 100% -
+    var(--gutter) * (var(--column) - 1)
+  );
+}
 ```
 
 There are many ways to define a grid, so this is not the only way to achieve it; but it highlights how we can generate columns with just CSS.
 
 The example above works well for nestable grids. Whenever you create a new container a nestable Grid will define a new set of columns based on its size. A similar approach can be followed if you want to only define a top level Grid (using `vw` instead of `%`) so that nested Grids don't create their own sub Grid inside them.
 
-Nested Grids are more common because they are easier to implement and to design for (more flexible) but the layout may not look as well structured as it would with a single top level Grid. There are trade offs to boths approaches but it's ultimately a design decision.
+Nested Grids are more common because they are easier to implement and to design for (more flexible) but the layout may not look as well structured as it would with a single top level Grid. There are trade offs to both approaches but it's ultimately a design decision.
 
 # Technology
 
