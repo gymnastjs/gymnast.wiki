@@ -1,3 +1,5 @@
+[![](https://github.com/obartra/reflex/blob/master/img/standards.png)](https://xkcd.com/927/)
+
 ## Why another Grid System?
 
 This is a fair question, with so many different grid systems out there, why another one?
@@ -6,10 +8,8 @@ This is a fair question, with so many different grid systems out there, why anot
 
 So, why do we need another one?
 
-[![](https://github.com/obartra/reflex/blob/master/img/standards.png)](https://xkcd.com/927/)
-
 These grid systems provide the basic page structure, the same way that a styleguide provides you with the different components to use, but we still need to write the code that glues them together. Some containers may need additional padding, some won't, maybe we want a card that has a full bleed on only one side.
 
-Reflex makes the assumption that all margins and paddings you'll need are fractions or multiples of the gutter size. So it makes it easy to add and modify them, directly, as part of the library.
+Reflex makes no assumptions when it comes to margins, paddings, columns and gutters. You can define your own aliases and specify how your grid system is built through the [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider). Reflex makes it easy to stay within the guidelines you define without getting in the way when you want to customize them.
 
-By doing that, we eliminate most of the glue code with styleguide.
+By doing that, we eliminate most of the glue code with styleguide. This is Reflex's main value proposition, flexibility through configuration of every property that defines the grid.
