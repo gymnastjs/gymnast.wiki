@@ -77,7 +77,7 @@ By default components are always rendered but you can also hide or show them bas
 ```jsx
   <Grid show="large">Only visible on large screen widths</Grid>
   <Grid show={['small', 'medium']}>Only visible on small and medium screen widths</Grid>
-  <Grid>Always visible</Grid<
+  <Grid>Always visible</Grid>
 ```
 
 And customizing the aliases:
@@ -90,7 +90,7 @@ And customizing the aliases:
 }} base={24}>
   <Grid show="XL">Only visible on XL screen widths</Grid>
   <Grid show={['L', 'M']}>Only visible on L and M screen widths</Grid>
-  <Grid>Always visible</Grid<
+  <Grid>Always visible</Grid>
 </ConfigProvider>
 ```
 
@@ -162,6 +162,12 @@ If you want to customize these defaults, you could define:
 </ConfigProvider>
 ```
 
+### verticalGutter
+
+`verticalGutter` indicates the separation to be used between multiple rows when using the [<Col />](https://github.com/obartra/reflex/wiki/Col) component. If not set it will default to `gutter` which defaults to 3 times `base`.
+
+So if `base` is `8px` and `verticalGutter` is `3`, vertical gutters are rendered as 24px of separation between rows (`3 * 8px = 24px`).
+
 ## React 15.5 limitations
 
 Because `ConfigProvider` renders its children directly, you must use React 16 or above if you want to return more than one element.
@@ -191,9 +197,3 @@ But the following cases would:
   <Grid size={2} />
 </ConfigProvider>
 ```
-
-### verticalGutter
-
-`verticalGutter` indicates the separation to be used between multiple rows when using the [<Col />](https://github.com/obartra/reflex/wiki/Col) component. If not set it will default to `gutter` which defaults to 3 times `base`.
-
-So if `base` is `8px` and `verticalGutter` is `3`, vertical gutters are rendered as 24px of separation between rows (`3 * 8px = 24px`).
