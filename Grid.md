@@ -1,6 +1,6 @@
-`<Grid />` is an infinitely nestable 12 column layout container. By default it has no margins or paddings but they can be added as needed using the `margin` or `padding` parameters. The columns defined are always relative to the container, not the parent element.
+`<Grid />` is an infinitely nestable column layout container. By default it has no margins or paddings but they can be added as needed using the `margin` or `padding` parameters. The columns defined are always relative to the container, not the parent element.
 
-It is available both, as a HOC (see [asGrid](https://github.com/obartra/reflex/blob/master/src/grid/asGrid.js)) and as an individual component (see [Grid](https://github.com/obartra/reflex/blob/master/src/grid/index.js)).
+It is available both, as a HOC (see [asGrid](https://github.com/obartra/reflex/blob/master/src/asGrid/index.js)) and as an individual component (see [Grid](https://github.com/obartra/reflex/blob/master/src/grid.js)).
 
 ## API
 
@@ -39,7 +39,7 @@ Vertically aligns the contents of the `Grid`:
 
 Indicates the default value to multiply spacing values with. i.e. if base is `8`, a `margin={2}` value becomes `margin: 16px`.
 
-The default is `8` but it can be changed through [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider). `base` should rarely need to be changed directly on a given component since the goal is for it to be consistent with the rest of the grid.
+The default is `8` but it can be changed through [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider). `base` or specifying it directly on the `<Grid />`. One should rarely need to be changed directly on a given component since the goal is for it to be consistent with the rest of the grid.
 
 ### InnerRef
 
@@ -75,7 +75,7 @@ A number or a spacing alias indicating the margin / padding to apply on that dir
 
 ### Size
 
-This parameter indicates the number of columns to size this component. The value can range from `1` through `12` (inclusive).
+This parameter indicates the number of columns to size this component. The value can range from `1` through the number of columns used (defaults to 12).
 
 There are 2 additional sizing options that cause an element to break its normal flow within the grid:
 
@@ -83,25 +83,3 @@ There are 2 additional sizing options that cause an element to break its normal 
 - `auto`: To evenly divide the remaining space with other elements.
 
 You can see usage examples of `'fit'` on the tab navigation on the [report page](https://obartra.github.io/reflex/?selectedKind=%20Examples&selectedStory=Report) example.
-
-## Page Margins
-
-This layout system has 48px page margins. This means that the top level Grid will have these margins. For convenience, we've created a `<Root>` component that does just that.
-
-For instance, the following 2 examples are equivalent:
-
-```jsx
-import { Root, Grid } from 'xn-reflex'
-
-// with Root
-<Root>
-  <Grid />
-  {/* ... */}
-</Root>
-
-// without Root
-<Grid margin={[0, 1.5]} />
-  <Grid />
-  {/* ... */}
-</Grid>
-```
