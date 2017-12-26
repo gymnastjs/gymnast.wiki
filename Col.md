@@ -2,7 +2,7 @@ A child `<Grid/>`, meant to be be placed next to other `<Grid />`s and to wrap a
 
 In order to properly autoflow, it assumes that it is placed in a grid with half margin on each side, no margin top and full bottom margin. This allows each `<Col>` to be placed after each other without having to be concerned on whether the element is at the beginning or at the end of the row.
 
-It is defined [here](https://github.com/obartra/reflex/blob/master/src/derived/col.js) and you can see the usage on the [autoflow example](https://obartra.github.io/reflex/?selectedKind=%20Api&selectedStory=Autoflow):
+It is defined [here](https://github.com/obartra/reflex/blob/master/src/col/index.js) and you can see the usage on the [autoflow example](https://obartra.github.io/reflex/?selectedKind=%20Api&selectedStory=Autoflow):
 
 ![Autoflow Example](https://github.com/obartra/reflex/blob/master/img/autoflow.png)
 
