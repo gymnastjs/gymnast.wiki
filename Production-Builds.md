@@ -2,7 +2,7 @@
 
 If you’re benchmarking or experiencing performance problems with Reflex, make sure you’re testing with the minified production build.
 
-By default, Reflex includes many helpful warnings. These warnings are very useful in development. However, they make React larger and slower so you should make sure to use the production version when you deploy the app.
+By default, Reflex includes many helpful warnings. These warnings are very useful in development. However, they make it larger and slower so you should make sure to use the production version when you deploy the app.
 
 ## Single-File Builds
 
