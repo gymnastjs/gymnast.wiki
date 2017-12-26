@@ -2,7 +2,7 @@
 
 Although all props passed to `<Root />` will be passed down to the underlying `<Grid />`, keep in mind that customizing size, margins and/or paddings may impact the resulting layout.
 
-In order to modify the page margins you should use [ConfigProvier](https://github.com/obartra/reflex/wiki/ConfigProvider)'s `pageMargin` parameter instead. This will allow you to reliably define margins for all responsive layouts as determined by `displayAliases`.
+In order to modify the page margins you should use [ConfigProvider](https://github.com/obartra/reflex/wiki/ConfigProvider)'s `pageMargin` parameter instead. This will allow you to reliably define margins for all responsive layouts as determined by `displayAliases`.
 
 ## Usage
 
